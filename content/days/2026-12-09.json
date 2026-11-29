@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-09",
+ "news": [],
+ "easy": [
+  {
+   "id": "aayv89tqv",
+   "cat": "pop",
+   "q": "In Charlie and the Chocolate Factory, how many golden tickets did Willy Wonka hide in his candy bars?",
+   "a": 5,
+   "type": "number",
+   "unit": "tickets",
+   "fact": "Charlie Bucket found the last one."
+  },
+  {
+   "id": "a4dpm1mz8",
+   "cat": "sports",
+   "q": "How many points is a made free throw worth in basketball?",
+   "a": 1,
+   "type": "number",
+   "unit": "points",
+   "fact": "Free throws are taken from 15 feet away."
+  },
+  {
+   "id": "a3j3m2cg3",
+   "cat": "history",
+   "q": "How many U.S. presidents have had the last name Adams?",
+   "a": 2,
+   "type": "number",
+   "unit": "presidents",
+   "fact": "John Adams and John Quincy Adams were the first father and son to both be president."
+  },
+  {
+   "id": "aq9ohmutf",
+   "cat": "geo",
+   "q": "How many U.S. states have a coastline on the Arctic Ocean?",
+   "a": 1,
+   "type": "number",
+   "unit": "states",
+   "fact": "Alaska's northern shore faces the Beaufort and Chukchi seas."
+  },
+  {
+   "id": "awqassee9",
+   "cat": "pop",
+   "q": "The stage musical Wicked was adapted into how many feature films?",
+   "a": 2,
+   "type": "number",
+   "unit": "films",
+   "fact": "Wicked came out in 2024 and Wicked: For Good in 2025."
+  }
+ ],
+ "medium": [
+  {
+   "id": "apv2x7obv",
+   "cat": "history",
+   "q": "The 1621 harvest feast often called the first Thanksgiving lasted how many days?",
+   "a": 3,
+   "type": "number",
+   "unit": "days",
+   "fact": "Pilgrim Edward Winslow wrote that about 90 Wampanoag men joined the celebration."
+  },
+  {
+   "id": "ahr2efokx",
+   "cat": "geo",
+   "q": "What is the number of the longest U.S. Interstate, which runs from Seattle to Boston?",
+   "a": 90,
+   "type": "number",
+   "unit": "Interstate",
+   "fact": "I-90 stretches about 3,020 miles."
+  },
+  {
+   "id": "ayviaaule",
+   "cat": "sports",
+   "q": "With the ball snapped from the 15-yard line, how many yards long is a standard NFL extra-point kick?",
+   "a": 33,
+   "type": "number",
+   "unit": "yards",
+   "fact": "The NFL moved the extra point back to the 15 in 2015."
+  },
+  {
+   "id": "aegehl7pg",
+   "cat": "pop",
+   "q": "Add up all the dots on a pair of standard six-sided dice. What's the total?",
+   "a": 42,
+   "type": "number",
+   "unit": "dots",
+   "fact": "Opposite faces of a standard die always add up to 7."
+  },
+  {
+   "id": "a09vcl3b3",
+   "cat": "pop",
+   "q": "In the 2003 movie Elf, Buddy says elves stick to how many main food groups?",
+   "a": 4,
+   "type": "number",
+   "unit": "food groups",
+   "fact": "They are candy, candy canes, candy corns and syrup."
+  }
+ ],
+ "hard": [
+  {
+   "id": "ay9hmul0s",
+   "cat": "sports",
+   "q": "In 1970, Tom Dempsey kicked an NFL-record field goal for the Saints. How many yards long was it?",
+   "a": 63,
+   "type": "number",
+   "unit": "yards",
+   "fact": "Dempsey was born without toes on his kicking foot."
+  },
+  {
+   "id": "avge1gd3v",
+   "cat": "geo",
+   "q": "A 2012 Chinese survey measured all sections of the Great Wall. To the nearest thousand miles, how long is it?",
+   "a": 13000,
+   "type": "number",
+   "unit": "miles",
+   "fact": "The survey counted about 13,171 miles of wall, trenches and natural barriers."
+  },
+  {
+   "id": "az4pt5p80",
+   "cat": "pop",
+   "q": "How many songs has Rihanna taken to No. 1 on the Billboard Hot 100?",
+   "a": 14,
+   "type": "number",
+   "unit": "songs",
+   "fact": "Her first was SOS in 2006."
+  },
+  {
+   "id": "avol88ha4",
+   "cat": "history",
+   "q": "Johannes Gutenberg's famous Bible is named for the number of lines on most of its pages. How many lines?",
+   "a": 42,
+   "type": "number",
+   "unit": "lines",
+   "fact": "Fewer than 50 copies are known to survive."
+  }
+ ]
+}

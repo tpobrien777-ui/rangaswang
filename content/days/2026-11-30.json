@@ -1,6 +1,27 @@
 {
  "date": "2026-11-30",
- "news": [],
+ "news": [
+  {
+   "id": "a0it0i2ft",
+   "cat": "news",
+   "q": "Adobe says U.S. shoppers set a record for online spending on Black Friday, Nov. 27. To the nearest billion, how many billion dollars did they spend?",
+   "a": 13,
+   "type": "number",
+   "unit": "billion $",
+   "fact": "Adobe pegged it at $13.1 billion, up 11.1% from last year.",
+   "src": "https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows"
+  },
+  {
+   "id": "a9wuo5dnw",
+   "cat": "news",
+   "q": "Ohio State shut out Michigan in The Game on Saturday, Nov. 28. How many points did the Buckeyes score?",
+   "a": 45,
+   "type": "number",
+   "unit": "points",
+   "fact": "The two rivals first met in 1897.",
+   "src": "https://www.espn.com/college-football/game/_/gameId/401858540/michigan-ohio-state"
+  }
+ ],
  "easy": [
   {
    "id": "a29osc2l0",
