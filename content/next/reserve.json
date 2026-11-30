@@ -1,0 +1,144 @@
+{
+ "holes": [
+  {
+   "id": "ai1p27n5s",
+   "par": 4,
+   "cat": "geo",
+   "q": "How many miles is it from New York's JFK Airport to Los Angeles's LAX, as the crow flies?",
+   "a": 2475,
+   "type": "number",
+   "unit": "miles",
+   "fact": "Flights usually take about an hour longer going west, into the jet stream."
+  },
+  {
+   "id": "abclap1bc",
+   "par": 4,
+   "cat": "geo",
+   "q": "One full spin of Venus takes how many Earth days?",
+   "a": 243,
+   "type": "number",
+   "unit": "days",
+   "fact": "That's longer than its whole year of 225 Earth days."
+  },
+  {
+   "id": "akfmndcpc",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did a newspaper print the first crossword puzzle?",
+   "a": 1913,
+   "type": "year",
+   "unit": "year",
+   "fact": "Arthur Wynne's puzzle ran in the New York World on Dec. 21, 1913, shaped like a diamond."
+  },
+  {
+   "id": "ae9b9kp6j",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the teddy bear get its name, after President Theodore Roosevelt?",
+   "a": 1902,
+   "type": "year",
+   "unit": "year",
+   "fact": "It started with a cartoon of Roosevelt refusing to shoot a bear on a Mississippi hunting trip."
+  },
+  {
+   "id": "aq392zivf",
+   "par": 5,
+   "cat": "history",
+   "q": "How many rooms does Buckingham Palace have?",
+   "a": 775,
+   "type": "number",
+   "unit": "rooms",
+   "fact": "That includes 78 bathrooms and 19 state rooms."
+  },
+  {
+   "id": "asucdmjg5",
+   "par": 5,
+   "cat": "geo",
+   "q": "How hot can a lightning bolt heat the air around it, in °F?",
+   "a": 50000,
+   "type": "number",
+   "unit": "°F",
+   "fact": "That's about five times hotter than the surface of the Sun."
+  },
+  {
+   "id": "alzs8ukyf",
+   "par": 5,
+   "cat": "geo",
+   "q": "How many miles does light travel in one second, to the nearest thousand?",
+   "a": 186000,
+   "type": "number",
+   "unit": "miles",
+   "fact": "At that speed you could circle Earth about seven and a half times in a second."
+  },
+  {
+   "id": "ang9cwo9f",
+   "par": 4,
+   "cat": "sports",
+   "q": "In what year was the first full Iditarod sled dog race run, from Anchorage to Nome?",
+   "a": 1973,
+   "type": "year",
+   "unit": "year",
+   "fact": "Dick Wilmarth won the first one in just over 20 days."
+  },
+  {
+   "id": "apg7wx2l1",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did a store first scan a product's barcode at checkout?",
+   "a": 1974,
+   "type": "year",
+   "unit": "year",
+   "fact": "It was a 10-pack of Wrigley's Juicy Fruit gum at a supermarket in Troy, Ohio."
+  },
+  {
+   "id": "ac0tumwbr",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did the first Starbucks open, in Seattle?",
+   "a": 1971,
+   "type": "year",
+   "unit": "year",
+   "fact": "It sold coffee beans, not brewed drinks, for its first years."
+  },
+  {
+   "id": "anq54mknj",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year was pre-sliced bread first sold?",
+   "a": 1928,
+   "type": "year",
+   "unit": "year",
+   "fact": "It went on sale in Chillicothe, Missouri, sliced by Otto Rohwedder's new machine."
+  },
+  {
+   "id": "an6yqel51",
+   "par": 5,
+   "cat": "geo",
+   "q": "How tall is Mount Sunflower, the highest point in Kansas, in feet above sea level?",
+   "a": 4039,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Kansas is flat, but it's tilted: the land rises about 3,000 feet from east to west."
+  },
+  {
+   "id": "ac9jpmrf7",
+   "par": 4,
+   "cat": "history",
+   "q": "How many million years ago did the dinosaurs (other than birds) die out?",
+   "a": 66,
+   "type": "number",
+   "unit": "million years",
+   "fact": "An asteroid about 6 miles wide hit what is now Mexico's Yucatán Peninsula."
+  },
+  {
+   "id": "amxc22omc",
+   "par": 3,
+   "cat": "history",
+   "q": "How many teeth does an adult have, counting wisdom teeth?",
+   "a": 32,
+   "type": "number",
+   "unit": "teeth",
+   "fact": "Many people never grow all four wisdom teeth."
+  }
+ ]
+}

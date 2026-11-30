@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-01",
+ "theme": "Stacks & Screens",
+ "holes": [
+  {
+   "id": "aw82yztkk",
+   "par": 4,
+   "cat": "news",
+   "q": "Thanksgiving was one of the slowest movie weekends in years. To the nearest million, how many million dollars did all movies make over the five-day holiday?",
+   "a": 217,
+   "type": "number",
+   "unit": "million $",
+   "fact": "That's per Sunday estimates. The Hunger Games: Sunrise on the Reaping led for a second straight week, with $83.5 million of it.",
+   "src": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html"
+  },
+  {
+   "id": "afgu4f0ql",
+   "par": 5,
+   "cat": "history",
+   "q": "How many miles of bookshelves does the Library of Congress have?",
+   "a": 838,
+   "type": "number",
+   "unit": "miles",
+   "fact": "It began in 1800 with 740 books. After the British burned it in 1814, Thomas Jefferson sold it 6,487 of his own."
+  },
+  {
+   "id": "ayr38s1kf",
+   "par": 3,
+   "cat": "history",
+   "q": "How many gallons are in a standard barrel of oil?",
+   "a": 42,
+   "type": "number",
+   "unit": "gallons",
+   "fact": "Pennsylvania oil producers settled on the 42-gallon barrel in the 1860s, and the industry still counts in it today."
+  }
+ ]
+}

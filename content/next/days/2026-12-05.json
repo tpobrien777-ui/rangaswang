@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "theme": "Nature's Records",
+ "holes": [
+  {
+   "id": "acna8qj8d",
+   "par": 4,
+   "cat": "geo",
+   "q": "How tall is Hyperion, a California coast redwood and the world's tallest known living tree, in feet?",
+   "a": 380,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Its exact spot in Redwood National Park is kept secret, and hiking to it can bring a $5,000 fine."
+  },
+  {
+   "id": "ateg8ik5a",
+   "par": 5,
+   "cat": "geo",
+   "q": "The leggiest animal ever recorded is a millipede found in Australia in 2021. How many legs does it have?",
+   "a": 1306,
+   "type": "number",
+   "unit": "legs",
+   "fact": "It's the first millipede known to truly have more than 1,000 legs, which is what \"millipede\" means."
+  },
+  {
+   "id": "ahr5gsfbf",
+   "par": 3,
+   "cat": "history",
+   "q": "How many bones are in the adult human body?",
+   "a": 206,
+   "type": "number",
+   "unit": "bones",
+   "fact": "More than half of them, 106, are in your hands and feet."
+  }
+ ]
+}

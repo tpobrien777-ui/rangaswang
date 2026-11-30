@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "theme": "Money Talks",
+ "holes": [
+  {
+   "id": "aif4ru783",
+   "par": 4,
+   "cat": "history",
+   "q": "How many of today's pennies (made since 1983) does it take to make one pound?",
+   "a": 181,
+   "type": "number",
+   "unit": "pennies",
+   "fact": "A modern penny is 97.5% zinc under a thin copper coat."
+  },
+  {
+   "id": "ahqwyf1rx",
+   "par": 5,
+   "cat": "history",
+   "q": "How tall would a stack of one million $1 bills be, in feet?",
+   "a": 358,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Each bill is about 0.0043 inches thick, so the stack would top the Statue of Liberty's torch (305 feet)."
+  },
+  {
+   "id": "aieu2b1mr",
+   "par": 4,
+   "cat": "history",
+   "q": "How many pounds does $1 million in $100 bills weigh, to the nearest pound?",
+   "a": 22,
+   "type": "number",
+   "unit": "pounds",
+   "fact": "Every U.S. bill weighs about the same as a small paper clip, whatever it's worth."
+  }
+ ]
+}

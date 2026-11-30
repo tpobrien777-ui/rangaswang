@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-07",
+ "theme": "Cookies & Carols",
+ "holes": [
+  {
+   "id": "am1tqqiyl",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did Ruth Wakefield invent the chocolate chip cookie at Massachusetts's Toll House Inn?",
+   "a": 1938,
+   "type": "year",
+   "unit": "year",
+   "fact": "She let Nestlé print her recipe on its packages in exchange for a lifetime supply of chocolate."
+  },
+  {
+   "id": "a9ol8ivps",
+   "par": 5,
+   "cat": "pop",
+   "q": "In what year was \"Jingle Bells\" first published?",
+   "a": 1857,
+   "type": "year",
+   "unit": "year",
+   "fact": "In 1965 it became the first song played in space, on a harmonica and bells smuggled aboard Gemini 6."
+  },
+  {
+   "id": "axxu9ijej",
+   "par": 3,
+   "cat": "pop",
+   "q": "How many fluid ounces are in a gallon of eggnog?",
+   "a": 128,
+   "type": "number",
+   "unit": "ounces",
+   "fact": "A gallon is 4 quarts, 8 pints or 16 cups, and each cup is 8 ounces."
+  }
+ ]
+}

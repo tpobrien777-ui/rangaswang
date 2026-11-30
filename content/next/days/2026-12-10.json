@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-10",
+ "theme": "Throwback Thursday",
+ "holes": [
+  {
+   "id": "a72z5fdwy",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the world's first cash machine (ATM) open, at a bank in London?",
+   "a": 1967,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its first user was the comic actor Reg Varney, and the most you could take out was £10."
+  },
+  {
+   "id": "af07o7cpa",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year did the first Ferris wheel spin, at the World's Fair in Chicago?",
+   "a": 1893,
+   "type": "year",
+   "unit": "year",
+   "fact": "It stood about 264 feet tall, and each of its 36 cars held up to 60 riders."
+  },
+  {
+   "id": "aahcjz4wp",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did E.T. the Extra-Terrestrial come out?",
+   "a": 1982,
+   "type": "year",
+   "unit": "year",
+   "fact": "It passed Star Wars as the highest-grossing film ever, and held the title until Jurassic Park."
+  }
+ ]
+}

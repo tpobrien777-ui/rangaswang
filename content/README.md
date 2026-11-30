@@ -5,6 +5,8 @@ Every day of the game is one file in `days/`, named for its date: `days/2026-10-
 
 The easiest way to edit is the **Question Studio** (`/studio/` on the site). You can also edit these files on github.com, or ask Claude.
 
+The new game at `/next/` has its own courses in `next/`, with their own format and rules: see `next/README.md`. Question ids must be unique across both.
+
 ## How a day is played
 
 A daily round is three holes: a par 5, a par 4 and a par 3. Every shot asks one question from that day's file:

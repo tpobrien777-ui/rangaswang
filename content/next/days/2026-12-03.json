@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "theme": "Famous Firsts",
+ "holes": [
+  {
+   "id": "adejo1b9s",
+   "par": 4,
+   "cat": "pop",
+   "q": "The first text message ever sent said \"Merry Christmas.\" In what year was it sent?",
+   "a": 1992,
+   "type": "year",
+   "unit": "year",
+   "fact": "Engineer Neil Papworth sent it from a computer to a phone on Dec. 3, 1992, 34 years ago today."
+  },
+  {
+   "id": "aa7hxxgtr",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year did the first Christmas tree with electric lights shine, in the New York home of Thomas Edison's partner Edward Johnson?",
+   "a": 1882,
+   "type": "year",
+   "unit": "year",
+   "fact": "Johnson hand-wired 80 red, white and blue bulbs, and the tree even turned."
+  },
+  {
+   "id": "avnvu1khq",
+   "par": 3,
+   "cat": "sports",
+   "q": "In what year did Jackie Robinson play his first Major League Baseball game?",
+   "a": 1947,
+   "type": "year",
+   "unit": "year",
+   "fact": "Every MLB player wears his No. 42 on April 15, Jackie Robinson Day."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "theme": "The Sunday Major",
+ "holes": [
+  {
+   "id": "amd1pibcl",
+   "par": 4,
+   "cat": "geo",
+   "q": "Pittsburgh is called the City of Bridges. How many bridges does it have?",
+   "a": 446,
+   "type": "number",
+   "unit": "bridges",
+   "fact": "That's more than Venice, Italy."
+  },
+  {
+   "id": "a7c3yburs",
+   "par": 5,
+   "cat": "geo",
+   "q": "By the Philippines' official 2016 count, how many islands make up the country?",
+   "a": 7641,
+   "type": "number",
+   "unit": "islands",
+   "fact": "The count jumped by 534 when better satellite mapping found islands nobody had charted."
+  },
+  {
+   "id": "ar0ejrcwx",
+   "par": 3,
+   "cat": "history",
+   "q": "How many seconds are in a day?",
+   "a": 86400,
+   "type": "number",
+   "unit": "seconds",
+   "fact": "A leap second has been added 27 times since 1972 to keep clocks in step with Earth's spin."
+  }
+ ]
+}

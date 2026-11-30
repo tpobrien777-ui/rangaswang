@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-08",
+ "theme": "Map Room",
+ "holes": [
+  {
+   "id": "ay6t7w5vb",
+   "par": 4,
+   "cat": "geo",
+   "q": "How many acres is New York's Central Park?",
+   "a": 843,
+   "type": "number",
+   "unit": "acres",
+   "fact": "It's bigger than the whole country of Monaco."
+  },
+  {
+   "id": "a9mvosufi",
+   "par": 5,
+   "cat": "geo",
+   "q": "How many miles long is the border between the U.S. and Canada, counting Alaska?",
+   "a": 5525,
+   "type": "number",
+   "unit": "miles",
+   "fact": "It's the longest border between any two countries in the world."
+  },
+  {
+   "id": "a39aza5ry",
+   "par": 3,
+   "cat": "history",
+   "q": "How many elements are on the periodic table?",
+   "a": 118,
+   "type": "number",
+   "unit": "elements",
+   "fact": "One of the newest, tennessine, is named for Tennessee."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-02",
+ "theme": "Space Race",
+ "holes": [
+  {
+   "id": "a23r1gg92",
+   "par": 4,
+   "cat": "geo",
+   "q": "How many Earth days does it take Mars to orbit the Sun once?",
+   "a": 687,
+   "type": "number",
+   "unit": "days",
+   "fact": "A Martian year is almost twice as long as ours, so you'd be about half your age there."
+  },
+  {
+   "id": "aeiv9e6pi",
+   "par": 5,
+   "cat": "history",
+   "q": "How fast does the International Space Station travel, in miles per hour, to the nearest 500?",
+   "a": 17500,
+   "type": "number",
+   "unit": "mph",
+   "fact": "That's fast enough to circle Earth about every 90 minutes, so the crew sees about 16 sunrises a day."
+  },
+  {
+   "id": "asih7new0",
+   "par": 3,
+   "cat": "geo",
+   "q": "On average, how many million miles is Earth from the Sun?",
+   "a": 93,
+   "type": "number",
+   "unit": "million miles",
+   "fact": "Sunlight covers that distance in about 8 minutes and 20 seconds."
+  }
+ ]
+}

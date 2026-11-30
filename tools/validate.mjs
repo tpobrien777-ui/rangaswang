@@ -85,6 +85,43 @@ if (existsSync(resPath)) {
 const future = files.map(f => f.replace(/\.json$/, '')).filter(d => d >= today);
 const ahead = future.length ? future[future.length - 1] : 'none';
 console.log(`Checked ${files.length} days and the reserve: ${seenIds.size} questions. Questions are ready through ${ahead}.`);
+
+// ---------- RangaSwang Next (/next/): one question per hole, three holes a day ----------
+const NEXT = join(ROOT, 'content', 'next', 'days');
+function checkHole(q, where) {
+  checkQ(q, where, false);
+  const at = `${where} "${String(q && q.q || '').slice(0, 60)}"`;
+  if (!q || typeof q !== 'object') return;
+  if (![3, 4, 5].includes(q.par)) errors.push(`${at}: "par" must be 3, 4 or 5`);
+  if (q.type === 'number' && typeof q.a === 'number' && q.a < 20) warnings.push(`${at}: answer ${q.a} is small; next-game answers should be 20 or more so guesses can land in between`);
+  if (q.type === 'year' && typeof q.a === 'number' && q.a < 1000) warnings.push(`${at}: very old year; the year zones (3/10/30 years) may feel tight`);
+}
+let nextFiles = [];
+if (existsSync(NEXT)) {
+  nextFiles = readdirSync(NEXT).filter(f => f.endsWith('.json')).sort();
+  for (const f of nextFiles) {
+    const where = `next/days/${f}`;
+    let pack;
+    try { pack = JSON.parse(readFileSync(join(NEXT, f), 'utf8')); }
+    catch (e) { errors.push(`${where}: not valid JSON (${e.message})`); continue; }
+    const date = f.replace(/\.json$/, '');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) errors.push(`${where}: file name must be YYYY-MM-DD.json`);
+    if (pack.date !== date) errors.push(`${where}: "date" inside the file should be "${date}"`);
+    if (!pack.theme) warnings.push(`${where}: no "theme" (shown as the course name and in tomorrow's teaser)`);
+    if (!Array.isArray(pack.holes) || pack.holes.length !== 3) { errors.push(`${where}: "holes" must be a list of exactly 3 questions`); continue; }
+    pack.holes.forEach((q, i) => checkHole(q, `${where} hole ${i + 1}`));
+  }
+  const nres = join(ROOT, 'content', 'next', 'reserve.json');
+  if (existsSync(nres)) {
+    try {
+      const r = JSON.parse(readFileSync(nres, 'utf8'));
+      if (!Array.isArray(r.holes)) errors.push('next/reserve.json: "holes" must be a list');
+      else { r.holes.forEach((q, i) => checkHole(q, `next/reserve hole ${i + 1}`)); if (r.holes.length < 6) warnings.push(`next/reserve.json: only ${r.holes.length} holes left in reserve`); }
+    } catch (e) { errors.push(`next/reserve.json: not valid JSON (${e.message})`); }
+  } else warnings.push('content/next/reserve.json is missing');
+  const nf = nextFiles.map(f => f.replace(/\.json$/, '')).filter(d => d >= today);
+  console.log(`Checked ${nextFiles.length} RangaSwang Next courses. Courses are ready through ${nf.length ? nf[nf.length - 1] : 'none'}.`);
+}
 warnings.forEach(w => console.log('  warning: ' + w));
 if (errors.length) {
   errors.forEach(e => console.log('  ERROR: ' + e));

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "theme": "Game Day",
+ "holes": [
+  {
+   "id": "axhzemjdz",
+   "par": 4,
+   "cat": "sports",
+   "q": "How many fans does Michigan Stadium, the Big House, officially hold?",
+   "a": 107601,
+   "type": "number",
+   "unit": "fans",
+   "fact": "It's the largest stadium in the United States."
+  },
+  {
+   "id": "a1dznwny0",
+   "par": 5,
+   "cat": "sports",
+   "q": "How many games are played in a full Major League Baseball regular season, counting every team?",
+   "a": 2430,
+   "type": "number",
+   "unit": "games",
+   "fact": "30 teams play 162 games each, and every game has two teams, so it's 30 × 162 ÷ 2."
+  },
+  {
+   "id": "aeg12l86l",
+   "par": 3,
+   "cat": "sports",
+   "q": "How many minutes long is a regulation NBA game?",
+   "a": 48,
+   "type": "number",
+   "unit": "minutes",
+   "fact": "Men's college games are 40 minutes, played in two halves."
+  }
+ ]
+}
