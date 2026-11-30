@@ -1,6 +1,27 @@
 {
  "date": "2026-12-01",
- "news": [],
+ "news": [
+  {
+   "id": "agxzsva4f",
+   "cat": "news",
+   "q": "The Ducks' Cutter Gauthier scored on Nov. 28 to tie the NHL record for goals in a single calendar month. How many goals did he score in November?",
+   "a": 20,
+   "type": "number",
+   "unit": "goals",
+   "fact": "Joe Malone set the mark with the Hamilton Tigers in February 1921.",
+   "src": "https://www.espn.com/nhl/story/_/id/50631611/cutter-gauthier-ties-nhl-record-20th-goal-november"
+  },
+  {
+   "id": "awuba56qx",
+   "cat": "news",
+   "q": "The Rockefeller Center Christmas tree will be lit on Wednesday, Dec. 2. How tall is this year's Norway spruce from West Edmeston, N.Y., in feet?",
+   "a": 76,
+   "type": "number",
+   "unit": "feet",
+   "fact": "It is topped by a 900-pound Swarovski crystal star.",
+   "src": "https://www.amny.com/lifestyle/holidays/pictures-rockefeller-center-christmas-tree-raised-2026/"
+  }
+ ],
  "easy": [
   {
    "id": "ae4ewjei9",

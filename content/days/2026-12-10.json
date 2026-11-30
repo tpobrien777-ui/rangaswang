@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-10",
+ "news": [],
+ "easy": [
+  {
+   "id": "ay5hpztsf",
+   "cat": "sports",
+   "q": "In American football, how many downs does the offense get to gain 10 yards?",
+   "a": 4,
+   "type": "number",
+   "unit": "downs",
+   "fact": "Teams often punt on fourth down rather than risk turning the ball over."
+  },
+  {
+   "id": "a2a0llc6c",
+   "cat": "pop",
+   "q": "In League of Legends, how many players are on each team in a standard match?",
+   "a": 5,
+   "type": "number",
+   "unit": "players",
+   "fact": "Standard matches are played on a map called Summoner's Rift."
+  },
+  {
+   "id": "atjdzp5d7",
+   "cat": "history",
+   "q": "How many years long is one term for a member of the U.S. House of Representatives?",
+   "a": 2,
+   "type": "number",
+   "unit": "years",
+   "fact": "Every House seat is up for election in every even-numbered year."
+  },
+  {
+   "id": "anllkgfu5",
+   "cat": "geo",
+   "q": "How many U.S. states have \"Dakota\" in their name?",
+   "a": 2,
+   "type": "number",
+   "unit": "states",
+   "fact": "North and South Dakota both joined the Union on Nov. 2, 1889."
+  },
+  {
+   "id": "atwljp3zv",
+   "cat": "pop",
+   "q": "In C.S. Lewis's The Lion, the Witch and the Wardrobe, how many Pevensie children step into Narnia?",
+   "a": 4,
+   "type": "number",
+   "unit": "children",
+   "fact": "Peter, Susan, Edmund and Lucy become kings and queens of Narnia."
+  }
+ ],
+ "medium": [
+  {
+   "id": "ao60tt6o7",
+   "cat": "history",
+   "q": "Seven U.S. bills are printed today, from the $1 to the $100. How many of them show a U.S. president on the front?",
+   "a": 5,
+   "type": "number",
+   "unit": "bills",
+   "fact": "Alexander Hamilton ($10) and Benjamin Franklin ($100) were never president."
+  },
+  {
+   "id": "abkiaedta",
+   "cat": "pop",
+   "q": "In what year did the first Call of Duty video game come out?",
+   "a": 2003,
+   "type": "year",
+   "unit": "year",
+   "fact": "The original game was set in World War II."
+  },
+  {
+   "id": "aghboxmv9",
+   "cat": "geo",
+   "q": "The Continental Divide runs through how many of the lower 48 U.S. states?",
+   "a": 5,
+   "type": "number",
+   "unit": "states",
+   "fact": "It crosses Montana, Idaho, Wyoming, Colorado and New Mexico."
+  },
+  {
+   "id": "avd6fl628",
+   "cat": "sports",
+   "q": "How many Super Bowls did Eli Manning win with the New York Giants?",
+   "a": 2,
+   "type": "number",
+   "unit": "Super Bowls",
+   "fact": "He was Super Bowl MVP both times, beating the Patriots each time."
+  },
+  {
+   "id": "as8jn60ue",
+   "cat": "pop",
+   "q": "Crayola's first box of crayons, sold in 1903, held how many colors?",
+   "a": 8,
+   "type": "number",
+   "unit": "colors",
+   "fact": "That first box sold for a nickel."
+  }
+ ],
+ "hard": [
+  {
+   "id": "ag5ny5dmj",
+   "cat": "history",
+   "q": "How many columns surround the Lincoln Memorial in Washington, D.C.?",
+   "a": 36,
+   "type": "number",
+   "unit": "columns",
+   "fact": "They stand for the 36 states in the Union when Lincoln died in 1865."
+  },
+  {
+   "id": "a2c0dbinx",
+   "cat": "pop",
+   "q": "How many Oscars did The Social Network win?",
+   "a": 3,
+   "type": "number",
+   "unit": "Oscars",
+   "fact": "Its wins included Best Adapted Screenplay for Aaron Sorkin."
+  },
+  {
+   "id": "akwho4lhp",
+   "cat": "sports",
+   "q": "The New York Yacht Club held sailing's America's Cup from 1851 until it finally lost in 1983. How many years was that?",
+   "a": 132,
+   "type": "number",
+   "unit": "years",
+   "fact": "Australia II ended the streak, often called the longest in sports history."
+  },
+  {
+   "id": "alhc0m5ug",
+   "cat": "geo",
+   "q": "To the nearest hundred miles, how long is the Alaska Highway from British Columbia to Alaska?",
+   "a": 1400,
+   "type": "number",
+   "unit": "miles",
+   "fact": "The U.S. Army built the first version in about eight months in 1942."
+  }
+ ]
+}
