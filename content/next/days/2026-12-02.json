@@ -1,16 +1,17 @@
 {
  "date": "2026-12-02",
- "theme": "Space Race",
+ "theme": "Lift Off",
  "holes": [
   {
-   "id": "a23r1gg92",
+   "id": "a26638gfr",
    "par": 4,
-   "cat": "geo",
-   "q": "How many Earth days does it take Mars to orbit the Sun once?",
-   "a": 687,
+   "cat": "news",
+   "q": "On Sunday, Nov. 29, U.S. airports had their busiest day of 2026. To the nearest 10,000, how many people did the TSA screen at checkpoints that day?",
+   "a": 3040000,
    "type": "number",
-   "unit": "days",
-   "fact": "A Martian year is almost twice as long as ours, so you'd be about half your age there."
+   "unit": "people",
+   "fact": "The exact count was 3,043,874, still about 90,700 short of the record set the same Sunday in 2025.",
+   "src": "https://www.thecontrail.org/tsa-record-sunday-after-thanksgiving-2026/"
   },
   {
    "id": "aeiv9e6pi",

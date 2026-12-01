@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-11",
+ "news": [],
+ "easy": [
+  {
+   "id": "aflae5loo",
+   "cat": "pop",
+   "q": "In the party game Twister, how many colors of circles are on the mat?",
+   "a": 4,
+   "type": "number",
+   "unit": "colors",
+   "fact": "The mat has red, blue, yellow and green circles, six of each."
+  },
+  {
+   "id": "a4zturney",
+   "cat": "sports",
+   "q": "The Tour de France lasts about how many weeks?",
+   "a": 3,
+   "type": "number",
+   "unit": "weeks",
+   "fact": "Riders get just two rest days in about 23 days of racing."
+  },
+  {
+   "id": "ay9p1egse",
+   "cat": "geo",
+   "q": "To the nearest hour, how many hours does it take Earth to spin once on its axis?",
+   "a": 24,
+   "type": "number",
+   "unit": "hours",
+   "fact": "Measured against the stars, one spin actually takes about 23 hours and 56 minutes."
+  },
+  {
+   "id": "a12vs7o6g",
+   "cat": "history",
+   "q": "In what year did the War of 1812 begin?",
+   "a": 1812,
+   "type": "year",
+   "unit": "year",
+   "fact": "The fighting actually lasted until early 1815."
+  },
+  {
+   "id": "aosvznreo",
+   "cat": "pop",
+   "q": "Counting the dog, how many members make up Mystery Inc. in Scooby-Doo?",
+   "a": 5,
+   "type": "number",
+   "unit": "members",
+   "fact": "Fred, Daphne, Velma, Shaggy and Scooby first solved mysteries on TV in 1969."
+  }
+ ],
+ "medium": [
+  {
+   "id": "a3jb8nrc8",
+   "cat": "pop",
+   "q": "In what year did Candy Crush Saga first launch?",
+   "a": 2012,
+   "type": "year",
+   "unit": "year",
+   "fact": "It started on Facebook in April 2012 and hit phones that November."
+  },
+  {
+   "id": "aany7v9k0",
+   "cat": "sports",
+   "q": "What jersey number does Giannis Antetokounmpo wear for the Milwaukee Bucks?",
+   "a": 34,
+   "type": "number",
+   "unit": "number",
+   "fact": "He has worn No. 34 since the Bucks drafted him in 2013."
+  },
+  {
+   "id": "azswtuzyb",
+   "cat": "geo",
+   "q": "To the nearest 10 percent, how much of Greenland is covered by ice?",
+   "a": 80,
+   "type": "number",
+   "unit": "percent",
+   "fact": "Its ice sheet is up to about 2 miles thick."
+  },
+  {
+   "id": "agfxj03ak",
+   "cat": "history",
+   "q": "How many full years did Queen Elizabeth II reign?",
+   "a": 70,
+   "type": "number",
+   "unit": "years",
+   "fact": "Her reign is the longest of any British monarch."
+  },
+  {
+   "id": "a504j2mqe",
+   "cat": "pop",
+   "q": "How many Best Actor Oscars has Tom Hanks won?",
+   "a": 2,
+   "type": "number",
+   "unit": "Oscars",
+   "fact": "He won in back-to-back years, for Philadelphia and Forrest Gump."
+  }
+ ],
+ "hard": [
+  {
+   "id": "abul2y6mv",
+   "cat": "geo",
+   "q": "To the nearest 100 feet, how high above sea level is the summit of Hawaii's Mauna Kea?",
+   "a": 13800,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Measured from its base on the ocean floor, it is taller than Mount Everest."
+  },
+  {
+   "id": "a3fu0ik97",
+   "cat": "sports",
+   "q": "How many points did Sidney Crosby score in his rookie NHL season, 2005-06?",
+   "a": 102,
+   "type": "number",
+   "unit": "points",
+   "fact": "He was the youngest player ever to reach 100 points in a season."
+  },
+  {
+   "id": "aw3mjr2qr",
+   "cat": "history",
+   "q": "In what year did Congress establish the Smithsonian Institution?",
+   "a": 1846,
+   "type": "year",
+   "unit": "year",
+   "fact": "It was funded by a British scientist, James Smithson, who never visited America."
+  },
+  {
+   "id": "az5qluqj0",
+   "cat": "pop",
+   "q": "How many weeks did Ed Sheeran's \"Shape of You\" spend at No. 1 on the Billboard Hot 100?",
+   "a": 12,
+   "type": "number",
+   "unit": "weeks",
+   "fact": "It was Billboard's top Hot 100 song of 2017."
+  }
+ ]
+}

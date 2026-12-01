@@ -139,6 +139,16 @@
    "type": "number",
    "unit": "teeth",
    "fact": "Many people never grow all four wisdom teeth."
+  },
+  {
+   "id": "a23r1gg92",
+   "par": 4,
+   "cat": "geo",
+   "q": "How many Earth days does it take Mars to orbit the Sun once?",
+   "a": 687,
+   "type": "number",
+   "unit": "days",
+   "fact": "A Martian year is almost twice as long as ours, so you'd be about half your age there."
   }
  ]
 }

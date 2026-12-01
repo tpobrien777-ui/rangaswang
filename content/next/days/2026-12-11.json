@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "theme": "Toy Box",
+ "holes": [
+  {
+   "id": "aag6w09u7",
+   "par": 4,
+   "cat": "history",
+   "q": "Mr. Potato Head became the first toy ever advertised on TV. In what year?",
+   "a": 1952,
+   "type": "year",
+   "unit": "year",
+   "fact": "The first kits came with just face parts. Kids had to supply their own real potato."
+  },
+  {
+   "id": "ar96dd122",
+   "par": 5,
+   "cat": "pop",
+   "q": "How many feet of wire go into one original metal Slinky?",
+   "a": 80,
+   "type": "number",
+   "unit": "feet",
+   "fact": "It was invented by accident in 1943, when an engineer knocked a spring off a shelf and watched it \"walk.\""
+  },
+  {
+   "id": "ais8ea9q9",
+   "par": 3,
+   "cat": "pop",
+   "q": "How many wooden blocks come in a standard Jenga set?",
+   "a": 54,
+   "type": "number",
+   "unit": "blocks",
+   "fact": "They start as a tower 18 levels high, three blocks per level."
+  }
+ ]
+}

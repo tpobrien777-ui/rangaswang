@@ -1,6 +1,27 @@
 {
  "date": "2026-12-02",
- "news": [],
+ "news": [
+  {
+   "id": "aqmdcdqo8",
+   "cat": "news",
+   "q": "The GTA VI soundtrack is the first video game album to hit No. 1 on the Billboard 200. To the nearest thousand, how many thousand vinyl copies did it sell in week one?",
+   "a": 57,
+   "type": "number",
+   "unit": "thousand copies",
+   "fact": "That was the biggest vinyl week for a multi-artist soundtrack since sales tracking began in 1991.",
+   "src": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/"
+  },
+  {
+   "id": "acxuqtdd5",
+   "cat": "news",
+   "q": "Rhamondre Stevenson tied a Patriots record with four touchdowns in a 35-10 win over the Chargers on Nov. 29. How many rushing yards did he have?",
+   "a": 109,
+   "type": "number",
+   "unit": "yards",
+   "fact": "He became the first NFL player this season to score four touchdowns in one game.",
+   "src": "https://www.patriots.com/news/game-notes-rhamondre-stevenson-becomes-first-player-in-the-nfl-this-season-with-four-total-touchdowns-in-a-single-game"
+  }
+ ],
  "easy": [
   {
    "id": "a1ko82s5p",
