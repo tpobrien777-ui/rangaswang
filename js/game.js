@@ -35,8 +35,10 @@ const NO = dayDiff(CFG.launch, TODAY) + 1;
 
 /* ---------- zones ---------- */
 // Numbers: how far off, as a ratio. Years: how many years off.
-const NZ = {cup:Math.log(1.02), green:Math.log(1.10), fairway:Math.log(1.35), rough:Math.log(2)};
-const YZ = {cup:0, green:3, fairway:10, rough:30};
+// The cup is a little forgiving (within 3%, or a year either side), like a gimme, so a guess that's
+// basically right drops. The green is where you finish the job.
+const NZ = {cup:Math.log(1.03), green:Math.log(1.10), fairway:Math.log(1.35), rough:Math.log(2)};
+const YZ = {cup:1, green:3, fairway:10, rough:30};
 const ZONES = ['cup', 'green', 'fairway', 'rough', 'water'];
 const ZNAME = {cup:'In the cup', green:'Green', fairway:'Fairway', rough:'Rough', water:'Water'};
 const ZEMO = {cup:'⛳', green:'🟩', fairway:'🟨', rough:'🟧', water:'🟦'};
@@ -47,7 +49,7 @@ function judge(it, g){
   let zone = 'water', lo = 0, hi = 1;
   if (it.type === 'year'){
     if (e <= Z.cup) zone = 'cup';
-    else if (e <= Z.green){ zone = 'green'; lo = 1; hi = Z.green; }
+    else if (e <= Z.green){ zone = 'green'; lo = Z.cup + 1; hi = Z.green; }
     else if (e <= Z.fairway){ zone = 'fairway'; lo = Z.green + 1; hi = Z.fairway; }
     else if (e <= Z.rough){ zone = 'rough'; lo = Z.fairway + 1; hi = Z.rough; }
   } else {
@@ -62,8 +64,8 @@ function judge(it, g){
   return {g, err, zone, dir, f};
 }
 const legend = it => it.type === 'year'
-  ? {green:'within 3 years', fairway:'within 10 years', rough:'within 30 years', water:'more than 30 years off', cup:'the exact year'}
-  : {green:'within 10%', fairway:'within 35%', rough:'within double or half', water:'more than double or half', cup:'within 2%'};
+  ? {green:'within 3 years', fairway:'within 10 years', rough:'within 30 years', water:'more than 30 years off', cup:'within a year'}
+  : {green:'within 10%', fairway:'within 35%', rough:'within double or half', water:'more than double or half', cup:'within 3%'};
 
 const HNAME = {'-4':'Condor', '-3':'Albatross', '-2':'Eagle', '-1':'Birdie', '0':'Par', '1':'Bogey', '2':'Double bogey', '3':'Triple bogey'};
 const holeName = h => !h.holed ? 'Picked up' : h.shots.length === 1 ? 'Hole-in-one' : HNAME[clamp(h.shots.length - h.par, -4, 3)];
@@ -271,16 +273,24 @@ function shotsHTML(it, hs){
   if (!hs.shots.length) return '';
   return hs.shots.map((s, i) => `<li class="z-${s.zone}"><i>${i + 1}</i><b>${fmtG(it, s.g)}</b><span>${s.zone === 'cup' ? 'Holed' : `${s.dir > 0 ? 'Long ▸' : '◂ Short'} · ${ZNAME[s.zone]}`}</span></li>`).join('');
 }
+// Plain-words feedback, with the size of the miss, so the next guess can be aimed.
 function hintFor(it, s){
-  const yr = it.type === 'year';
-  const up = yr ? 'later' : 'higher', down = yr ? 'earlier' : 'lower';
-  const way = s.dir > 0 ? down : up;
-  if (s.zone === 'water') return yr
-    ? `Splash. More than 30 years ${s.dir > 0 ? 'too late' : 'too early'}. Go a lot ${way}.`
-    : `Splash. ${s.dir > 0 ? 'Way long: the answer is less than half that' : 'Way short: the answer is more than double that'}.`;
-  if (s.zone === 'rough') return `${s.dir > 0 ? 'Long' : 'Short'}, in the rough. Go ${way}.`;
-  if (s.zone === 'fairway') return `${s.dir > 0 ? 'Long' : 'Short'}, in the fairway. A bit ${way}.`;
-  if (s.zone === 'green') return `On the green, just ${s.dir > 0 ? 'past' : 'short'}. Nudge it ${way}.`;
+  const long = s.dir > 0, e = Math.abs(s.err), side = long ? 'long' : 'short';
+  if (it.type === 'year'){
+    const when = long ? 'too late' : 'too early', way = long ? 'earlier' : 'later';
+    if (s.zone === 'water') return `Splash. More than 30 years ${when}. Go a lot ${way}.`;
+    if (s.zone === 'rough') return `${long ? 'Long' : 'Short'}, in the rough: 11 to 30 years ${when}. Go ${way}.`;
+    if (s.zone === 'fairway') return `${long ? 'Long' : 'Short'}, in the fairway: 4 to 10 years ${when}. A bit ${way}.`;
+    if (s.zone === 'green') return `On the green: just 2 or 3 years ${when}. Knock it in.`;
+    return '';
+  }
+  const way = long ? 'lower' : 'higher';
+  if (s.zone === 'water') return `Splash. ${long ? 'Way long: the answer is less than half your guess' : 'Way short: the answer is more than double your guess'}.`;
+  if (s.zone === 'rough') return `${long ? 'Long' : 'Short'}, in the rough: more than 35% off. Go ${way}.`;
+  if (s.zone === 'fairway') return `${long ? 'Long' : 'Short'}, in the fairway: 10% to 35% off. A bit ${way}.`;
+  if (s.zone === 'green') return e <= Math.log(1.05)
+    ? `So close! On the green, less than 5% ${side}. Just a touch ${way}.`
+    : `On the green, 5% to 10% ${side}. Nudge it ${way}.`;
   return '';
 }
 function forWhat(hs){
@@ -366,6 +376,9 @@ function holeOver(){
   $('#cAns').textContent = `${fmtG(it, it.a)}${it.type === 'year' ? '' : ' ' + it.unit}`;
   $('#cLine').textContent = hs.shots.map(s => ZEMO[s.zone]).join('') + (hs.holed ? '' : ' ✖');
   $('#cFact').textContent = it.fact;
+  const lastG = hs.shots[hs.shots.length - 1];
+  $('#cClose').hidden = !(hs.holed && lastG.g !== it.a);
+  $('#cClose').textContent = hs.holed && lastG.g !== it.a ? `Your ${fmtG(it, lastG.g)} was close enough to drop.` : '';
   $('#cCrowd').innerHTML = STATS.on ? '<p class="small">Checking how everyone played this hole…</p>' : '';
   $('#nextBtn').textContent = lastHole ? 'See your scorecard' : `Hole ${r.h + 2} ▸`;
   showOnly(cast);

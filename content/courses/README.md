@@ -9,11 +9,13 @@ Three holes, one question each, and **everyone plays the same three holes**. A g
 
 | Zone | Numbers | Years |
 |---|---|---|
-| Cup (holed) | within 2% | the exact year |
+| Cup (holed) | within 3% | within a year |
 | Green | within 10% | within 3 years |
 | Fairway | within 35% | within 10 years |
 | Rough | within double or half | within 30 years |
 | Water | further off | further off |
+
+The cup is a little forgiving on purpose, like a gimme: a guess that's basically right drops. On the green the game tells players whether they're within 5% (or 2 to 3 years), so the putt is very makeable.
 
 Players keep guessing until they hole out. A hole closes at triple bogey (par + 3).
 

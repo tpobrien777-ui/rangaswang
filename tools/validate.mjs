@@ -94,7 +94,7 @@ function checkHole(q, where) {
   if (!q || typeof q !== 'object') return;
   if (![3, 4, 5].includes(q.par)) errors.push(`${at}: "par" must be 3, 4 or 5`);
   if (q.type === 'number' && typeof q.a === 'number' && q.a < 20) warnings.push(`${at}: answer ${q.a} is small; course answers should be 20 or more so guesses can land in between`);
-  if (q.type === 'year' && typeof q.a === 'number' && q.a < 1000) warnings.push(`${at}: very old year; the year zones (3/10/30 years) may feel tight`);
+  if (q.type === 'year' && typeof q.a === 'number' && q.a < 1000) warnings.push(`${at}: very old year; the year zones (1/3/10/30 years) may feel tight`);
 }
 let nextFiles = [];
 if (existsSync(NEXT)) {
