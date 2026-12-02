@@ -149,6 +149,16 @@
    "type": "number",
    "unit": "days",
    "fact": "A Martian year is almost twice as long as ours, so you'd be about half your age there."
+  },
+  {
+   "id": "adejo1b9s",
+   "par": 4,
+   "cat": "pop",
+   "q": "The first text message ever sent said \"Merry Christmas.\" In what year was it sent?",
+   "a": 1992,
+   "type": "year",
+   "unit": "year",
+   "fact": "Engineer Neil Papworth sent it from a computer to a phone on Dec. 3, 1992."
   }
  ]
 }

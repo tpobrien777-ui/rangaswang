@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-12",
+ "news": [],
+ "easy": [
+  {
+   "id": "a0fjxzegg",
+   "cat": "pop",
+   "q": "How many colors come in a bag of plain milk chocolate M&M's?",
+   "a": 6,
+   "type": "number",
+   "unit": "colors",
+   "fact": "Blue replaced tan in 1995 after fans voted for it."
+  },
+  {
+   "id": "atfjzonyx",
+   "cat": "sports",
+   "q": "In cornhole, how many points do you get for tossing a bag through the hole?",
+   "a": 3,
+   "type": "number",
+   "unit": "points",
+   "fact": "A bag that stays on the board scores 1 point."
+  },
+  {
+   "id": "az77ub0gc",
+   "cat": "geo",
+   "q": "How many minarets stand around India's Taj Mahal?",
+   "a": 4,
+   "type": "number",
+   "unit": "minarets",
+   "fact": "They lean slightly outward, so they'd fall away from the tomb in an earthquake."
+  },
+  {
+   "id": "atp1dgzj4",
+   "cat": "history",
+   "q": "In the carol The Twelve Days of Christmas, how many lords are a-leaping?",
+   "a": 10,
+   "type": "number",
+   "unit": "lords",
+   "fact": "The lyrics were first printed in England around 1780."
+  },
+  {
+   "id": "aomjtp8mh",
+   "cat": "pop",
+   "q": "In a standard competitive match of the video game Rocket League, how many cars are on each team?",
+   "a": 3,
+   "type": "number",
+   "unit": "cars",
+   "fact": "Rocket League launched in 2015 and went free-to-play in 2020."
+  }
+ ],
+ "medium": [
+  {
+   "id": "a2xwknjw3",
+   "cat": "sports",
+   "q": "In what year did Tony Hawk land skateboarding's first 900, two and a half spins in the air?",
+   "a": 1999,
+   "type": "year",
+   "unit": "year",
+   "fact": "He did it at the X Games, the same year Tony Hawk's Pro Skater came out."
+  },
+  {
+   "id": "au00zpfjz",
+   "cat": "pop",
+   "q": "Hot Wheels launched in 1968 with a first lineup of how many die-cast cars?",
+   "a": 16,
+   "type": "number",
+   "unit": "cars",
+   "fact": "Collectors call them the Sweet 16; the first one made was a Custom Camaro."
+  },
+  {
+   "id": "a13je9cut",
+   "cat": "geo",
+   "q": "How many passenger capsules ride on the London Eye?",
+   "a": 32,
+   "type": "number",
+   "unit": "capsules",
+   "fact": "They're numbered 1 to 33, skipping 13 for luck."
+  },
+  {
+   "id": "aeiqcsg5i",
+   "cat": "history",
+   "q": "To the nearest million, how many immigrants passed through New York's Ellis Island between 1892 and 1954?",
+   "a": 12,
+   "type": "number",
+   "unit": "million",
+   "fact": "About 40% of Americans can trace an ancestor through it."
+  },
+  {
+   "id": "a2lzeh40m",
+   "cat": "sports",
+   "q": "How many days does each of pro sumo's top-division tournaments last?",
+   "a": 15,
+   "type": "number",
+   "unit": "days",
+   "fact": "There are six of these tournaments a year, three of them in Tokyo."
+  }
+ ],
+ "hard": [
+  {
+   "id": "a9utq0q3m",
+   "cat": "geo",
+   "q": "How many miles long is the Missouri River?",
+   "a": 2341,
+   "type": "number",
+   "unit": "miles",
+   "fact": "It edges out the Mississippi by about a mile as North America's longest river."
+  },
+  {
+   "id": "az3enbi6c",
+   "cat": "pop",
+   "q": "How many episodes of Mister Rogers' Neighborhood were made?",
+   "a": 895,
+   "type": "number",
+   "unit": "episodes",
+   "fact": "Fred Rogers taped the last one in 2000, and it aired in 2001."
+  },
+  {
+   "id": "a0wbxsebe",
+   "cat": "sports",
+   "q": "Before losing to the Washington Generals in 1971, the Harlem Globetrotters had won how many games in a row?",
+   "a": 2495,
+   "type": "number",
+   "unit": "games",
+   "fact": "The Generals' Red Klotz hit the winning shot."
+  },
+  {
+   "id": "a70iam3ku",
+   "cat": "history",
+   "q": "In what year did Hershey's Kisses first go on sale?",
+   "a": 1907,
+   "type": "year",
+   "unit": "year",
+   "fact": "Their name may come from the smooching sound the machine made as it dropped the chocolate."
+  }
+ ]
+}

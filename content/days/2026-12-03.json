@@ -1,6 +1,27 @@
 {
  "date": "2026-12-03",
- "news": [],
+ "news": [
+  {
+   "id": "ahc47jsd6",
+   "cat": "news",
+   "q": "Adobe says U.S. shoppers set a one-day record for online spending on Cyber Monday, Nov. 30. To the nearest billion, how many billion dollars did they spend?",
+   "a": 16,
+   "type": "number",
+   "unit": "billion $",
+   "fact": "Adobe pegged it at $15.6 billion, beating its own forecast of $15.1 billion.",
+   "src": "https://chainstoreage.com/adobe-cyber-monday-online-sales-hit-156b-break-one-day-record"
+  },
+  {
+   "id": "aml0alsbu",
+   "cat": "news",
+   "q": "Chuba Hubbard ran for three touchdowns as the Panthers beat the Buccaneers 38-20 on Monday night, Nov. 30. How many rushing yards did he have?",
+   "a": 198,
+   "type": "number",
+   "unit": "yards",
+   "fact": "It was a career high, against the NFL's top-ranked run defense.",
+   "src": "https://www.espn.com/nfl/recap/_/gameId/401873094"
+  }
+ ],
  "easy": [
   {
    "id": "abozf4dj7",

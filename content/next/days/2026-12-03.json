@@ -3,14 +3,15 @@
  "theme": "Famous Firsts",
  "holes": [
   {
-   "id": "adejo1b9s",
+   "id": "an6nmi3dx",
    "par": 4,
-   "cat": "pop",
-   "q": "The first text message ever sent said \"Merry Christmas.\" In what year was it sent?",
-   "a": 1992,
-   "type": "year",
-   "unit": "year",
-   "fact": "Engineer Neil Papworth sent it from a computer to a phone on Dec. 3, 1992, 34 years ago today."
+   "cat": "news",
+   "q": "A silver soup tureen sold for a record $15.9 million at Christie's in London on Dec. 1. How many pounds does it weigh?",
+   "a": 44,
+   "type": "number",
+   "unit": "pounds",
+   "fact": "French goldsmith Juste-Aurèle Meissonnier made it in the 1730s; its twin sits in the Cleveland Museum of Art.",
+   "src": "https://www.clickondetroit.com/entertainment/2026/12/02/a-silver-soup-dish-smashes-records-and-sells-for-almost-16-million-at-auction/"
   },
   {
    "id": "aa7hxxgtr",
