@@ -16,7 +16,7 @@ const fmtN = n => Number(n).toLocaleString('en-US');
 /* ---------- settings and saved data ---------- */
 const CFG = Object.assign({siteUrl:'', launch:'2026-10-26', supabaseUrl:'', supabaseKey:''}, window.RS_CONFIG || {});
 const SITE = (CFG.siteUrl || location.origin).replace(/\/$/, '');
-const PLAY_URL = SITE + '/next/';
+const PLAY_URL = SITE + '/';
 const KEY = 'rangaswang.next.v1', CLASSIC_KEY = 'rangaswang.site.v1';
 const classic = store.get(CLASSIC_KEY, {});
 const save = Object.assign({rounds:{}, muted:false, name:'', device:'', mulligans:0, frozen:[], milestones:[], outfit:'clubhouse', howto:false}, store.get(KEY, {}));
@@ -121,13 +121,13 @@ const okHole = q => q && q.id && q.q && Number.isFinite(Number(q.a)) && [3, 4, 5
 const toHole = q => ({id:String(q.id), cat:String(q.cat || 'pop'), q:String(q.q), a:Math.round(Number(q.a)), type:q.type === 'year' ? 'year' : 'number',
   unit:String(q.unit || ''), fact:String(q.fact || ''), par:Number(q.par)});
 async function loadCourse(key){
-  const raw = await getJSON(`../content/next/days/${key}.json`);
+  const raw = await getJSON(`content/courses/days/${key}.json`);
   if (raw && Array.isArray(raw.holes) && raw.holes.filter(okHole).length >= 3)
     return {theme:String(raw.theme || ''), holes:raw.holes.filter(okHole).slice(0, 3).map(toHole)};
   return null;
 }
 async function fallbackCourse(key){
-  const raw = await getJSON('../content/next/reserve.json');
+  const raw = await getJSON('content/courses/reserve.json');
   const list = (raw && Array.isArray(raw.holes) ? raw.holes : []).filter(okHole).map(toHole);
   if (list.length < 3) return null;
   const start = (dayDiff('2026-01-01', key) * 3) % list.length;
@@ -206,7 +206,7 @@ function paintBar(){
   if (!r || (!r.done && !r.holes[0].shots.length)){ sc.textContent = `Par ${coursePar()}`; return; }
   const d = roundToPar(r), thru = r.holes.filter(h => h.done).length;
   if (thru) sc.classList.add(d < 0 ? 'under' : d > 0 ? 'over' : 'e');
-  sc.textContent = r.done ? `${roundStrokes(r)} · ${toParTxt(d)}` : thru ? `${toParTxt(d)} thru ${thru}` : `Hole ${r.h + 1}`;
+  sc.textContent = r.done ? `Final ${toParTxt(d)}` : thru ? `${toParTxt(d)} thru ${thru}` : `Hole ${r.h + 1}`;
 }
 
 /* ---------- intro ---------- */
@@ -245,9 +245,10 @@ function renderIntro(){
     <div class="theme"><small>Today's course</small><b>${esc(state.course.theme || 'Daily Course')}</b><span>Par ${coursePar()}</span></div>
     ${courseCardHTML(state.course, r)}
     ${streakLine}
+    <p class="streakline" id="introClub" hidden></p>
     ${howToHTML(!save.howto)}
     <div class="stick"><button class="go big" id="teeBtn" type="button">${started ? `Resume on hole ${r.h + 1}` : 'Tee off'}</button>
-    <a class="classic" href="../">Play the classic game</a></div>`;
+    <a class="classic" href="classic/">Play the classic game</a></div>`;
   showOnly(intro);
   $('#teeBtn').addEventListener('click', () => {
     Scene.unlock();
@@ -520,15 +521,15 @@ function lockerHTML(){
       <span class="sw" style="background:${o.p.vest};box-shadow:inset 0 -7px 0 ${o.p.check}"></span>
       <b>${esc(o.name)}</b><small>${open ? (save.outfit === o.id ? 'Wearing' : 'Wear it') : `${o.at}-day streak`}</small></button>`;
   }).join('');
-  return `<div class="sect"><h3>Rusty's locker</h3>
-    <div class="fits">${fits}</div>
-    <div class="stats">
+  return `<div class="sect"><div class="stats">
       <div class="stat"><b>${ls.rounds}</b><small>Rounds</small></div>
       <div class="stat"><b>${ls.avg == null ? '—' : toParTxt(Math.round(ls.avg * 10) / 10)}</b><small>Avg to par</small></div>
       <div class="stat"><b>${ls.best == null ? '—' : toParTxt(ls.best)}</b><small>Best</small></div>
       <div class="stat"><b>${ls.birdies}</b><small>Birdies or better</small></div>
       <div class="stat"><b>${ls.aces}</b><small>Aces</small></div>
-    </div></div>`;
+    </div>
+    <h3>Rusty's locker</h3>
+    <div class="fits">${fits}</div></div>`;
 }
 function tomorrowHTML(){
   const t = state.tomorrow;
@@ -536,13 +537,13 @@ function tomorrowHTML(){
     <span class="cd">Tees off in <b id="countdown">—</b></span></div>`;
 }
 function renderFinal(){
-  const r = R(), d = roundToPar(r), strokes = roundStrokes(r);
+  const r = R(), d = roundToPar(r), strokes = roundStrokes(r), hc = hcpNow();
   const shareLbl = canNativeShare() ? 'Share' : 'Copy result';
   finalEl.innerHTML = `
     <div class="eyebrow"><span class="wm" role="img" aria-label="RangaSwang">RANGA<i class="rmk" aria-hidden="true"></i>SWANG</span> No. ${NO} · ${esc(state.course.theme)}</div>
     <div class="result">
       <div class="mark ${d === 0 ? 'e' : (d < 0 ? 'u' : 'o') + Math.min(3, Math.abs(d))}">${toParTxt(d)}</div>
-      <div><h2 class="rname">${toParWords(d)}</h2><div class="rsub"><b>${strokes} strokes</b> on a par ${coursePar()}</div></div>
+      <div><h2 class="rname">${toParWords(d)}</h2><div class="rsub"><b>${strokes} strokes</b> on a par ${coursePar()}${hc.cur ? ` · handicap <b>${fmtHcp(hc.cur.idx)}</b>` : ''}</div></div>
     </div>
     ${vsHTML()}
     <div class="share">
@@ -552,10 +553,13 @@ function renderFinal(){
     </div>
     ${streakHTML()}
     ${tomorrowHTML()}
-    ${STATS.on ? '<div class="sect" id="boardSect"></div><div class="sect" id="tourSect"></div>' : ''}
+    ${STATS.on ? '<div class="sect" id="clubSect" hidden></div><div class="sect" id="boardSect"></div><div class="sect" id="tourSect"></div>' : ''}
+    ${save.reminded ? '' : remindHTML()}
     <div class="sect"><h3>Your round</h3>${recapHTML()}</div>
+    <div class="sect"><h3>Your game</h3>${hcpHTML()}</div>
     ${lockerHTML()}
-    <div class="sect foot">${howToHTML(false)}<a class="classic" href="../">Play the classic game</a></div>`;
+    ${save.reminded ? remindHTML() : ''}
+    <div class="sect foot">${howToHTML(false)}<a class="classic" href="classic/">Play the classic game</a></div>`;
   showOnly(finalEl);
   finalEl.scrollTop = 0;
   $('#shareBtn').addEventListener('click', doShare);
@@ -564,7 +568,248 @@ function renderFinal(){
     save.outfit = o.id; persist(); Scene.setOutfit(o.p);
     finalEl.querySelectorAll('.fit').forEach(x => { x.classList.toggle('on', x === b); const s = x.querySelector('small'); if (!x.disabled) s.textContent = x === b ? 'Wearing' : 'Wear it'; });
   }));
-  renderBoard(); renderTour(); tickCountdown();
+  renderBoard(); renderTour(); renderClubs(); wireRemind(); tickCountdown();
+  requestAnimationFrame(drawHcpChart);
+}
+
+/* ---------- handicap ----------
+   Like a real handicap index: the average of your best rounds against par from your last 20.
+   Best 1 of 3–5 rounds, 2 of 6–8, 3 of 9–11 … up to 8 of 20. Classic rounds count too, so it carries over. */
+const HCP_PICK = n => n < 3 ? 0 : n <= 5 ? 1 : n <= 8 ? 2 : n <= 11 ? 3 : n <= 14 ? 4 : n <= 16 ? 5 : n <= 18 ? 6 : n === 19 ? 7 : 8;
+function hcpRounds(){
+  const byDay = new Map();
+  Object.values(classic.rounds || {}).forEach(r => {
+    if (!r || !r.done || !Array.isArray(r.holes) || !r.holes.length || r.short || !r.day) return;
+    byDay.set(r.day, {day:r.day, toPar:r.holes.reduce((a, h) => a + (h.done ? h.shots.length - h.par : 0), 0), strokes:r.holes.reduce((a, h) => a + h.shots.length, 0)});
+  });
+  Object.values(save.rounds).forEach(r => {
+    if (!r || !r.done || !Array.isArray(r.holes) || r.holes.length !== 3 || !r.day) return;
+    byDay.set(r.day, {day:r.day, toPar:roundToPar(r), strokes:roundStrokes(r)});
+  });
+  return [...byDay.values()].sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
+}
+function hcpNow(){
+  const done = hcpRounds();
+  const hist = done.map((p, i) => {
+    const recent = done.slice(Math.max(0, i - 19), i + 1).map(x => x.toPar);
+    const k = HCP_PICK(recent.length);
+    const idx = k ? Math.round(10 * recent.slice().sort((a, b) => a - b).slice(0, k).reduce((a, b) => a + b, 0) / k) / 10 : null;
+    return Object.assign({}, p, {idx, n:recent.length, k});
+  });
+  const pts = hist.filter(p => p.idx != null);
+  const cur = pts.length ? pts[pts.length - 1] : null, prev = pts.length > 1 ? pts[pts.length - 2] : null;
+  return {hist, pts, cur, delta: cur && prev ? Math.round(10 * (cur.idx - prev.idx)) / 10 : null, rounds: hist.length};
+}
+// Golf style: 2.4 means about 2 over par on your good days; +1.2 means better than par.
+const fmtHcp = v => v == null ? '—' : v <= -0.05 ? '+' + Math.abs(v).toFixed(1) : Math.abs(v) < .05 ? '0.0' : v.toFixed(1);
+const shortDay = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', {month:'short', day:'numeric'}); };
+function hcpHTML(){
+  const h = hcpNow();
+  if (!h.cur){
+    const left = 3 - h.rounds;
+    return `<div class="hcp"><div class="hn"><small>Handicap</small><b>—</b></div>
+      <span class="hd">Finish ${left} more ${left === 1 ? 'round' : 'rounds'} to get your handicap.</span></div>`;
+  }
+  const d = h.delta;
+  const delta = d == null ? 'Your first handicap.'
+    : Math.abs(d) < .05 ? 'No change since your last round.'
+    : `${d < 0 ? '▼' : '▲'} ${Math.abs(d).toFixed(1)} ${d < 0 ? 'better' : 'worse'} than after your last round.`;
+  const plus = h.pts.some(p => p.idx < 0);
+  return `<div class="hcp"><div class="hn"><small>Handicap</small><b>${fmtHcp(h.cur.idx)}</b></div><span class="hd">${delta}</span></div>
+    <p class="small">The average of your best ${h.cur.k} of your last ${h.cur.n} rounds against par, like a real handicap. Lower is better${plus ? ', and a + means better than par' : ''}.</p>
+    ${h.pts.length >= 2 ? `<div class="hchart" id="hChart"></div>
+    <details class="htable"><summary>Show your handicap as a table</summary><table>
+      <tr><th>Day</th><th>Score</th><th>Handicap after</th></tr>
+      ${h.hist.slice().reverse().map(p => `<tr><td>${shortDay(p.day)}</td><td>${p.strokes} (${toParTxt(p.toPar)})</td><td>${fmtHcp(p.idx)}</td></tr>`).join('')}
+    </table></details>` : ''}`;
+}
+let hcpRO = null;
+function drawHcpChart(){
+  const el = $('#hChart'); if (!el) return;
+  const pts = hcpNow().pts; if (pts.length < 2) return;
+  const W = Math.max(240, el.clientWidth || 320), H = 170, m = {t: 16, r: 46, b: 26, l: 34};
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const x = i => m.l + i * iw / (pts.length - 1);
+  let lo = Math.min(...pts.map(p => p.idx)), hi = Math.max(...pts.map(p => p.idx));
+  const step = hi - lo <= 4 ? 1 : hi - lo <= 10 ? 2 : 5;
+  lo = Math.floor((lo - .25) / step) * step; hi = Math.ceil((hi + .25) / step) * step;
+  if (hi - lo < 2 * step) hi = lo + 2 * step;
+  const y = v => m.t + (hi - v) / (hi - lo) * ih;
+  const tick = v => v < 0 ? '+' + Math.abs(v) : String(v);
+  let grid = '';
+  for (let v = lo; v <= hi + 1e-9; v += step)
+    grid += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" stroke-width="1"/>
+      <text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12" fill="var(--ink-2)">${tick(v)}</text>`;
+  const path = pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.idx).toFixed(1)}`).join('');
+  const last = pts.length - 1;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" tabindex="0" role="img"
+      aria-label="Handicap over ${pts.length} rounds, from ${fmtHcp(pts[0].idx)} to ${fmtHcp(pts[last].idx)}. Use the arrow keys to step through rounds.">
+      ${grid}
+      <text x="${m.l}" y="${H - 6}" font-size="12" fill="var(--ink-2)">${shortDay(pts[0].day)}</text>
+      <text x="${W - m.r}" y="${H - 6}" text-anchor="end" font-size="12" fill="var(--ink-2)">${shortDay(pts[last].day)}</text>
+      <path d="${path}" fill="none" stroke="var(--hcp)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <line id="hX" x1="0" x2="0" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink-2)" stroke-width="1" visibility="hidden"/>
+      <circle id="hDot" r="4.5" fill="var(--hcp)" stroke="var(--paper)" stroke-width="2" cx="${x(last)}" cy="${y(pts[last].idx)}"/>
+      <text id="hEnd" x="${x(last) + 10}" y="${y(pts[last].idx) + 5}" font-size="15" font-weight="800" font-family="var(--display)" fill="var(--ink)">${fmtHcp(pts[last].idx)}</text>
+      <rect x="${m.l - 12}" y="0" width="${iw + 24}" height="${H}" fill="transparent"/>
+    </svg><div class="htip" id="hTip" hidden></div>`;
+  const svg = el.querySelector('svg'), tip = $('#hTip'), cx = $('#hX'), dot = $('#hDot'), end = $('#hEnd');
+  let cur = last;
+  const show = i => {
+    cur = clamp(i, 0, last);
+    const p = pts[cur], px = x(cur), py = y(p.idx);
+    cx.setAttribute('x1', px); cx.setAttribute('x2', px); cx.setAttribute('visibility', 'visible');
+    dot.setAttribute('cx', px); dot.setAttribute('cy', py);
+    end.setAttribute('visibility', cur === last ? 'visible' : 'hidden');
+    tip.replaceChildren();
+    const b = document.createElement('b'); b.textContent = fmtHcp(p.idx);
+    tip.append(b, document.createTextNode(`${shortDay(p.day)} · shot ${p.strokes} (${toParTxt(p.toPar)})`));
+    tip.hidden = false;
+    const tw = tip.offsetWidth, sxr = svg.getBoundingClientRect().width / W;
+    tip.style.left = clamp(px * sxr - tw / 2, 0, el.clientWidth - tw) + 'px';
+  };
+  const hide = () => {
+    cx.setAttribute('visibility', 'hidden'); tip.hidden = true; cur = last;
+    dot.setAttribute('cx', x(last)); dot.setAttribute('cy', y(pts[last].idx)); end.setAttribute('visibility', 'visible');
+  };
+  const near = e => { const r = svg.getBoundingClientRect(), vx = (e.clientX - r.left) * W / r.width; return Math.round((vx - m.l) / (iw / (pts.length - 1))); };
+  svg.addEventListener('pointermove', e => show(near(e)));
+  svg.addEventListener('pointerdown', e => show(near(e)));
+  svg.addEventListener('pointerleave', hide);
+  svg.addEventListener('focus', () => show(cur));
+  svg.addEventListener('blur', hide);
+  svg.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); show(cur + 1); }
+    else if (e.key === 'Home'){ e.preventDefault(); show(0); }
+    else if (e.key === 'End'){ e.preventDefault(); show(last); }
+  });
+  if (!hcpRO && window.ResizeObserver){
+    let lastW = el.clientWidth;
+    hcpRO = new ResizeObserver(() => { const c = $('#hChart'); if (c && Math.abs(c.clientWidth - lastW) > 2){ lastW = c.clientWidth; drawHcpChart(); } });
+  }
+  if (hcpRO){ hcpRO.disconnect(); hcpRO.observe(el); }
+}
+
+/* ---------- clubhouses: private leaderboards for a group chat ---------- */
+let clubIn = (() => { const c = (new URLSearchParams(location.search).get('club') || '').toUpperCase().replace(/[^A-Z2-9]/g, ''); return c.length === 6 ? c : ''; })();
+const clubs = {list:null, boards:{}, ready:false};
+const clubUrl = code => `${SITE}/?club=${code}`;
+async function syncClubs(){
+  if (!STATS.on) return;
+  if (clubIn){
+    const code = clubIn; clubIn = '';
+    const j = await STATS.rpc('next_club_join', {p_device:save.device, p_code:code});
+    if (j && j.code) toast(`You joined ${j.name}. Your scores show on its board.`);
+    else if (j === null) toast("That clubhouse link didn't work. Ask for a fresh one.");
+    try { const u = new URL(location.href); u.searchParams.delete('club'); history.replaceState(null, '', u.pathname + u.search + u.hash); } catch(e){}
+  }
+  const list = await STATS.rpc('next_my_clubs', {p_device:save.device});
+  if (!Array.isArray(list)){ clubs.ready = false; renderClubs(); return; }
+  clubs.list = list; clubs.ready = true;
+  await Promise.all(list.slice(0, 5).map(async c => { clubs.boards[c.code] = await STATS.rpc('next_club_board', {p_code:c.code, p_day:TODAY, p_device:save.device}); }));
+  renderClubs(); paintIntroClub();
+}
+function clubTodayRows(B){
+  return (B.today || []).map(e => boardRow(e, e.to_par)).join('');
+}
+function clubHTML(c){
+  const B = clubs.boards[c.code];
+  const waiting = B ? Math.max(0, B.members - B.played) : 0;
+  const today = B && B.today && B.today.length ? `<ol class="board">${clubTodayRows(B)}</ol>` : `<p class="small">Nobody's played today yet.</p>`;
+  const week = B && B.week && B.week.length > 1 ? `<details class="cweek"><summary>This week's standings</summary><ol class="board">${B.week.slice(0, 10).map(e => boardRow(e, e.score)).join('')}</ol></details>` : '';
+  return `<div class="club" data-code="${c.code}">
+    <div class="chead"><b>${esc(c.name)}</b><span class="small">${c.members} ${c.members === 1 ? 'member' : 'members'}${B ? ` · ${B.played} played today${waiting ? `, ${waiting} to go` : ''}` : ''}</span></div>
+    ${today}${week}
+    <div class="btnrow"><button class="ghost sm" type="button" data-invite="${c.code}">Invite friends</button><button class="linkbtn" type="button" data-leave="${c.code}">Leave</button></div>
+  </div>`;
+}
+function renderClubs(){
+  const el = $('#clubSect'); if (!el) return;
+  if (!clubs.ready){ el.hidden = true; return; }
+  el.hidden = false;
+  const list = clubs.list || [];
+  el.innerHTML = `<h3>Clubhouses</h3>
+    ${list.length ? list.slice(0, 5).map(clubHTML).join('') : `<p class="small">A clubhouse is a private leaderboard for your group chat, family or office. Start one, share the link, and see who's winning today and this week.</p>`}
+    <form class="nameform" id="clubForm"><label for="clubIn">${list.length ? 'Start another clubhouse' : 'Name your clubhouse'}</label>
+      <div class="nrow"><input id="clubIn" maxlength="24" placeholder="The Group Chat" enterkeyhint="done"><button class="ghost" type="submit">Start</button></div></form>`;
+  $('#clubForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const name = $('#clubIn').value.trim().slice(0, 24) || 'Clubhouse';
+    const c = await STATS.rpc('next_club_create', {p_device:save.device, p_name:name});
+    if (!c || !c.code){ toast("Couldn't start it. Try again in a minute."); return; }
+    toast(`${c.name} is open. Invite your friends.`);
+    await syncClubs();
+    invite(c.code, c.name);
+  });
+  el.querySelectorAll('[data-invite]').forEach(b => b.addEventListener('click', () => {
+    const c = list.find(x => x.code === b.dataset.invite); invite(c.code, c.name);
+  }));
+  el.querySelectorAll('[data-leave]').forEach(b => b.addEventListener('click', async () => {
+    if (!b.dataset.armed){ b.dataset.armed = '1'; b.textContent = 'Tap again to leave'; setTimeout(() => { if (b.isConnected){ delete b.dataset.armed; b.textContent = 'Leave'; } }, 3000); return; }
+    await STATS.rpc('next_club_leave', {p_device:save.device, p_code:b.dataset.leave});
+    toast('You left the clubhouse.'); syncClubs();
+  }));
+}
+async function invite(code, name){
+  const txt = `Join my RangaSwang clubhouse "${name}". Three trivia holes a day, and we see who wins: ${clubUrl(code)}`;
+  if (canNativeShare()){ try { await navigator.share({text: txt}); return; } catch(e){ if (e && e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(txt); toast('Invite link copied. Paste it in the group chat.'); }
+  catch(e){ prompt('Copy this invite:', txt); }
+}
+function paintIntroClub(){
+  const el = $('#introClub'); if (!el || !clubs.list || !clubs.list.length) return;
+  const c = clubs.list[0], B = clubs.boards[c.code]; if (!B) return;
+  const lead = B.today && B.today[0];
+  el.innerHTML = `🏠 <b>${esc(c.name)}</b>: ${B.played} of ${B.members} played today${lead ? `. ${lead.me ? "You're" : esc(lead.name) + ' is'} leading at ${toParTxt(lead.to_par)}` : ''}.`;
+  el.hidden = false;
+}
+
+/* ---------- a daily reminder, without accounts or push servers: a repeating calendar event ---------- */
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; const b = $('#installBtn'); if (b) b.hidden = false; });
+const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+function icsFor(hhmm){
+  const [hh, mm] = hhmm.split(':').map(Number);
+  const d = TOMORROW.replace(/-/g, ''), t = `${String(hh).padStart(2, '0')}${String(mm).padStart(2, '0')}00`;
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RangaSwang//Daily tee time//EN', 'BEGIN:VEVENT',
+    `UID:rangaswang-daily-${save.device}@rangaswang.com`, `DTSTAMP:${stamp}`, `DTSTART:${d}T${t}`, 'DURATION:PT5M', 'RRULE:FREQ=DAILY',
+    'SUMMARY:⛳ RangaSwang tee time', `DESCRIPTION:Today's three holes are ready: ${SITE}/`, `URL:${SITE}/`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:RangaSwang tee time', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+}
+function gcalFor(hhmm){
+  const [hh, mm] = hhmm.split(':').map(Number);
+  const d = TOMORROW.replace(/-/g, ''), t0 = `${String(hh).padStart(2, '0')}${String(mm).padStart(2, '0')}00`;
+  const end = new Date(2000, 0, 1, hh, mm + 5), t1 = `${String(end.getHours()).padStart(2, '0')}${String(end.getMinutes()).padStart(2, '0')}00`;
+  let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
+  const q = new URLSearchParams({action:'TEMPLATE', text:'⛳ RangaSwang tee time', details:`Today's three holes are ready: ${SITE}/`, dates:`${d}T${t0}/${d}T${t1}`, recur:'RRULE:FREQ=DAILY'});
+  if (tz) q.set('ctz', tz);
+  return 'https://calendar.google.com/calendar/render?' + q.toString();
+}
+function remindHTML(){
+  return `<div class="sect" id="remindSect"><h3>Never miss a round</h3>
+    <p class="small">Get a nudge at the same time every day: it adds a repeating reminder to your calendar.</p>
+    <div class="remind"><label for="remindAt">Remind me at</label><input type="time" id="remindAt" value="${esc(save.remindAt || '08:00')}">
+      <a class="ghost sm" id="icsBtn" href="#">Apple or Outlook</a><a class="ghost sm" id="gcalBtn" href="#" target="_blank" rel="noopener">Google Calendar</a></div>
+    ${standalone ? '' : `<p class="small">${isIOS ? 'Want it on your home screen like an app? Tap <b>Share</b>, then <b>Add to Home Screen</b>.' : ''}</p><button class="ghost sm" id="installBtn" type="button" ${installEvt ? '' : 'hidden'}>Add to home screen</button>`}
+  </div>`;
+}
+function wireRemind(){
+  const at = $('#remindAt'); if (!at) return;
+  const paint = () => {
+    const v = /^\d{2}:\d{2}$/.test(at.value) ? at.value : '08:00';
+    const ics = $('#icsBtn');
+    ics.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(icsFor(v));
+    if (isIOS) ics.removeAttribute('download'); else ics.setAttribute('download', 'rangaswang-tee-time.ics');
+    $('#gcalBtn').href = gcalFor(v);
+  };
+  at.addEventListener('change', () => { save.remindAt = at.value; persist(); paint(); });
+  [$('#icsBtn'), $('#gcalBtn')].forEach(a => a.addEventListener('click', () => { save.reminded = true; persist(); }));
+  paint();
+  const ib = $('#installBtn');
+  if (ib) ib.addEventListener('click', async () => { if (!installEvt) return; installEvt.prompt(); try { await installEvt.userChoice; } catch(e){} installEvt = null; ib.hidden = true; });
 }
 
 /* ---------- leaderboards ---------- */
@@ -580,6 +825,7 @@ async function loadBoards(){
   state.board = B || false; renderBoard();
   const T = B ? await STATS.rpc('next_week_board', {p_today:TODAY, p_device:save.device, p_limit:10}) : null;
   state.tour = T || false; renderTour();
+  syncClubs();
 }
 function boardRow(e, score){
   return `<li class="${e.me ? 'me' : ''}"><span class="lr">${e.rank}</span><span class="ln">${esc(e.name)}${e.me ? ' <i>you</i>' : ''}</span><span class="lp ${score < 0 ? 'u' : score > 0 ? 'o' : ''}">${toParTxt(score)}</span></li>`;
@@ -645,7 +891,7 @@ async function boot(){
   state.course = course || await fallbackCourse(TODAY);
   state.tomorrow = tomorrow;
   if (!state.course){
-    intro.innerHTML = `<h1 class="title"><span class="wm">RANGA<i class="rmk" aria-hidden="true"></i>SWANG</span></h1><p class="lede"><b>Today's course is still being set up.</b> Check back in a little while.</p><a class="classic" href="../">Play the classic game</a>`;
+    intro.innerHTML = `<h1 class="title"><span class="wm">RANGA<i class="rmk" aria-hidden="true"></i>SWANG</span></h1><p class="lede"><b>Today's course is still being set up.</b> Check back in a little while.</p><a class="classic" href="classic/">Play the classic game</a>`;
     return;
   }
   const saved = save.rounds[TODAY];
@@ -665,6 +911,7 @@ async function boot(){
   if (hs.done){ state.phase = 'rest'; holeOver(); return; }
   renderIntro();
   requestAnimationFrame(() => { measureDock(); Scene.snap(); });
+  syncClubs();
 }
 boot();
 })();

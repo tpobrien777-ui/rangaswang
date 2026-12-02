@@ -1,4 +1,4 @@
--- RangaSwang Next: live stats for the new one-question-per-hole game at /next/
+-- RangaSwang: live stats for the daily game (one question per hole) at rangaswang.com
 -- Paste this whole file into Supabase → SQL Editor → New query, then click Run.
 -- It only adds new tables and functions (all named next_…). The classic game's data is untouched.
 -- Safe to run again: it adds what's missing and refreshes the functions.
@@ -7,6 +7,7 @@
 --   next_shots   one row per guess: day, hole, shot number, the guess, how far off it was, where it landed.
 --                Powers "your tee shot was closer than 81% of players" and the crowd chart after each hole.
 --   next_rounds  one row per finished round: name, strokes per hole. Powers the daily and weekly leaderboards.
+--   next_clubs, next_club_members  clubhouses: private leaderboards for groups of friends.
 -- Players are identified only by the random device code their browser already uses. No emails, no accounts.
 --
 -- Moderation: to pull a name off the leaderboards, open Table Editor → next_rounds and set "hidden" to true.
@@ -123,39 +124,42 @@ $$;
 -- ---------- this week's tour (Monday through Sunday) ----------
 -- Your tour score is your strokes against par for every round this week, plus 3 over for each day you
 -- skipped since Monday (today doesn't count as skipped until it's over).
+create or replace function public.next_week_scores(p_today date)
+returns table (device uuid, name text, hidden boolean, played bigint, missed int, score bigint)
+language sql stable security definer set search_path = public
+as $$
+  with bounds as (select date_trunc('week', p_today)::date as w0, p_today as t),
+  days as (
+    select d.day, public.next_day_par(d.day) as par
+    from (select distinct n.day from next_rounds n, bounds b where n.day between b.w0 and b.t) d
+  ),
+  per as (
+    select n.device,
+           (array_agg(n.name order by n.day desc))[1] as name,
+           bool_or(n.hidden)                           as hidden,
+           count(*)                                    as played,
+           count(*) filter (where n.day < b.t)         as played_before_today,
+           sum(n.total - d.par)                        as to_par
+    from next_rounds n join days d on d.day = n.day cross join bounds b
+    group by n.device
+  )
+  select per.device, per.name, per.hidden, per.played,
+         greatest(0, (select t - w0 from bounds) - per.played_before_today::int) as missed,
+         per.to_par + 3 * greatest(0, (select t - w0 from bounds) - per.played_before_today) as score
+  from per
+$$;
+
 create or replace function public.next_week_board(p_today date, p_device uuid default null, p_limit int default 10)
 returns json
 language sql stable security definer set search_path = public
 as $$
-  with bounds as (
-    select date_trunc('week', p_today)::date as w0, p_today as t
-  ),
-  days as (
-    select r.day, public.next_day_par(r.day) as par
-    from (select distinct day from next_rounds, bounds where day between w0 and t) r
-  ),
-  per as (
-    select n.device,
-           (array_agg(n.name order by n.day desc))[1]  as name,
-           bool_or(n.hidden)                            as hidden,
-           count(*)                                     as played,
-           count(*) filter (where n.day < b.t)          as played_before_today,
-           sum(n.total - d.par)                         as to_par
-    from next_rounds n join days d on d.day = n.day cross join bounds b
-    group by n.device
-  ),
-  scored as (
-    select per.*, ((select t - w0 from bounds) - played_before_today) as missed,
-           to_par + 3 * greatest(0, (select t - w0 from bounds) - played_before_today) as score
-    from per
-  ),
-  ranked as (
+  with ranked as (
     select s.*, rank() over (order by score, played desc) as rnk,
            row_number() over (order by score, played desc, name) as pos
-    from scored s
+    from public.next_week_scores(p_today) s
   )
   select json_build_object(
-    'week_start', (select w0 from bounds),
+    'week_start', date_trunc('week', p_today)::date,
     'players', (select count(*) from ranked),
     'top', coalesce((
       select json_agg(json_build_object('rank', rnk, 'name', name, 'score', score, 'played', played,
@@ -207,17 +211,146 @@ begin
 end
 $$;
 
+-- ---------- clubhouses: a private leaderboard for a group of friends ----------
+-- Anyone can start one and share its invite link (rangaswang.com/?club=CODE). Members see each other's
+-- scores for today and this week. Limits: 10 clubhouses started per player, 30 joined, 500 members each.
+create table if not exists public.next_clubs (
+  code       text        primary key check (code ~ '^[A-Z2-9]{6}$'),
+  name       text        not null,
+  created_by uuid        not null,
+  created_at timestamptz not null default now()
+);
+create table if not exists public.next_club_members (
+  code      text        not null references public.next_clubs (code) on delete cascade,
+  device    uuid        not null,
+  joined_at timestamptz not null default now(),
+  primary key (code, device)
+);
+create index if not exists next_club_members_device_idx on public.next_club_members (device);
+alter table public.next_clubs        enable row level security;
+alter table public.next_club_members enable row level security;
+revoke all on public.next_clubs, public.next_club_members from anon, authenticated;
+
+create or replace function public.next_club_create(p_device uuid, p_name text)
+returns json
+language plpgsql security definer set search_path = public
+as $$
+declare
+  v_code text;
+  v_name text;
+  tries  int := 0;
+begin
+  if p_device is null then return null; end if;
+  if (select count(*) from next_clubs where created_by = p_device) >= 10 then return null; end if;
+  if (select count(*) from next_club_members where device = p_device) >= 30 then return null; end if;
+  v_name := regexp_replace(coalesce(p_name, ''), '[^A-Za-z0-9 ._''&!-]', '', 'g');
+  v_name := left(btrim(regexp_replace(v_name, '\s+', ' ', 'g')), 24);
+  if v_name = '' or lower(regexp_replace(v_name, '[^A-Za-z]', '', 'g'))
+       ~ '(fuck|shit|cunt|nigg|fag|bitch|dick|cock|pussy|slut|whore|rape|nazi|hitler)' then
+    v_name := 'Clubhouse';
+  end if;
+  loop
+    v_code := (select string_agg(substr('ABCDEFGHJKLMNPQRSTUVWXYZ23456789', 1 + floor(random() * 32)::int, 1), '')
+               from generate_series(1, 6));
+    exit when not exists (select 1 from next_clubs where code = v_code);
+    tries := tries + 1;
+    if tries > 20 then return null; end if;
+  end loop;
+  insert into next_clubs (code, name, created_by) values (v_code, v_name, p_device);
+  insert into next_club_members (code, device) values (v_code, p_device);
+  return json_build_object('code', v_code, 'name', v_name, 'members', 1);
+end
+$$;
+
+create or replace function public.next_club_join(p_device uuid, p_code text)
+returns json
+language plpgsql security definer set search_path = public
+as $$
+declare
+  v_code text := upper(btrim(coalesce(p_code, '')));
+  v_name text;
+begin
+  if p_device is null then return null; end if;
+  select name into v_name from next_clubs where code = v_code;
+  if v_name is null then return null; end if;
+  if not exists (select 1 from next_club_members where code = v_code and device = p_device) then
+    if (select count(*) from next_club_members where device = p_device) >= 30 then return null; end if;
+    if (select count(*) from next_club_members where code = v_code) >= 500 then return null; end if;
+    insert into next_club_members (code, device) values (v_code, p_device) on conflict do nothing;
+  end if;
+  return json_build_object('code', v_code, 'name', v_name,
+    'members', (select count(*) from next_club_members where code = v_code));
+end
+$$;
+
+create or replace function public.next_club_leave(p_device uuid, p_code text)
+returns void
+language sql security definer set search_path = public
+as $$
+  delete from next_club_members where code = upper(btrim(coalesce(p_code, ''))) and device = p_device
+$$;
+
+create or replace function public.next_my_clubs(p_device uuid)
+returns json
+language sql stable security definer set search_path = public
+as $$
+  select coalesce(json_agg(json_build_object('code', c.code, 'name', c.name,
+           'members', (select count(*) from next_club_members m2 where m2.code = c.code)) order by m.joined_at), '[]'::json)
+  from next_club_members m join next_clubs c on c.code = m.code
+  where m.device = p_device
+$$;
+
+-- Today's scores and this week's tour, for members only.
+create or replace function public.next_club_board(p_code text, p_day date, p_device uuid)
+returns json
+language sql stable security definer set search_path = public
+as $$
+  with club as (select code, name from next_clubs where code = upper(btrim(coalesce(p_code, '')))),
+  mem as (select m.device from next_club_members m join club c on c.code = m.code),
+  par as (select public.next_day_par(p_day) as p),
+  today as (
+    select r.device, case when r.hidden and r.device <> p_device then 'Rookie' else r.name end as name, r.total,
+           rank() over (order by r.total) as rnk, row_number() over (order by r.total, r.created_at) as pos
+    from next_rounds r join mem using (device) where r.day = p_day
+  ),
+  week as (
+    select w.device, case when w.hidden and w.device <> p_device then 'Rookie' else w.name end as name, w.score, w.played,
+           rank() over (order by w.score, w.played desc) as rnk, row_number() over (order by w.score, w.played desc, w.name) as pos
+    from public.next_week_scores(p_day) w join mem using (device)
+  )
+  select case when not exists (select 1 from mem where device = p_device) then null else json_build_object(
+    'code', (select code from club), 'name', (select name from club),
+    'members', (select count(*) from mem),
+    'played', (select count(*) from today),
+    'today', coalesce((select json_agg(json_build_object('rank', rnk, 'name', name, 'total', total,
+               'to_par', total - (select p from par), 'me', device = p_device) order by pos) from (select * from today order by pos limit 50) t), '[]'::json),
+    'week', coalesce((select json_agg(json_build_object('rank', rnk, 'name', name, 'score', score, 'played', played,
+               'me', device = p_device) order by pos) from (select * from week order by pos limit 50) t), '[]'::json)
+  ) end
+$$;
+
 -- ---------- who may call what ----------
 revoke all on function public.next_day_par(date)                                                    from public;
 revoke all on function public.next_record_shot(date, uuid, int, int, double precision, real, text)  from public;
 revoke all on function public.next_hole_crowd(date, int)                                            from public;
 revoke all on function public.next_day_board(date, uuid, int)                                       from public;
 revoke all on function public.next_week_board(date, uuid, int)                                      from public;
+revoke all on function public.next_week_scores(date)                                               from public;
+revoke all on function public.next_club_create(uuid, text)                                          from public;
+revoke all on function public.next_club_join(uuid, text)                                            from public;
+revoke all on function public.next_club_leave(uuid, text)                                           from public;
+revoke all on function public.next_my_clubs(uuid)                                                   from public;
+revoke all on function public.next_club_board(text, date, uuid)                                     from public;
 revoke all on function public.next_submit_round(date, uuid, text, int[], int[])                     from public;
 grant execute on function public.next_record_shot(date, uuid, int, int, double precision, real, text) to anon, authenticated;
 grant execute on function public.next_hole_crowd(date, int)                                           to anon, authenticated;
 grant execute on function public.next_day_board(date, uuid, int)                                      to anon, authenticated;
 grant execute on function public.next_week_board(date, uuid, int)                                     to anon, authenticated;
+grant execute on function public.next_club_create(uuid, text)                                         to anon, authenticated;
+grant execute on function public.next_club_join(uuid, text)                                           to anon, authenticated;
+grant execute on function public.next_club_leave(uuid, text)                                          to anon, authenticated;
+grant execute on function public.next_my_clubs(uuid)                                                  to anon, authenticated;
+grant execute on function public.next_club_board(text, date, uuid)                                    to anon, authenticated;
 grant execute on function public.next_submit_round(date, uuid, text, int[], int[])                    to anon, authenticated;
 
 -- ---------- for you: how the new game is doing (SQL: select * from next_daily_activity) ----------

@@ -5,7 +5,7 @@ Every day of the game is one file in `days/`, named for its date: `days/2026-10-
 
 The easiest way to edit is the **Question Studio** (`/studio/` on the site). You can also edit these files on github.com, or ask Claude.
 
-The new game at `/next/` has its own courses in `next/`, with their own format and rules: see `next/README.md`. Question ids must be unique across both.
+**This format is retired.** Since December 2026 the daily game at rangaswang.com uses the courses in `courses/` (see `courses/README.md`). These files still feed the classic game at `/classic/`, which runs on what's here and the reserve. Nothing new needs to be added. Question ids must stay unique across both folders.
 
 ## How a day is played
 
