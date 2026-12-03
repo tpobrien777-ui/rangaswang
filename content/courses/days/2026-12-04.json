@@ -3,14 +3,15 @@
  "theme": "Money Talks",
  "holes": [
   {
-   "id": "aif4ru783",
+   "id": "aq4lu8s9c",
    "par": 4,
-   "cat": "history",
-   "q": "How many of today's pennies (made since 1983) does it take to make one pound?",
-   "a": 181,
+   "cat": "news",
+   "q": "Americans opened their wallets for nonprofits on GivingTuesday, Dec. 1. To the nearest hundred million, how many million dollars did they give?",
+   "a": 4400,
    "type": "number",
-   "unit": "pennies",
-   "fact": "A modern penny is 97.5% zinc under a thin copper coat."
+   "unit": "million $",
+   "fact": "That's $4.4 billion, up 9% from last year, and almost 20 million people chipped in money.",
+   "src": "https://abcnews.com/US/wireStory/americans-gave-44b-givingtuesday-participation-rose-annual-day-138614944"
   },
   {
    "id": "ahqwyf1rx",

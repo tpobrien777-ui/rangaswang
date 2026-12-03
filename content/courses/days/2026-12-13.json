@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-13",
+ "theme": "The Winter Major",
+ "holes": [
+  {
+   "id": "azxahtm2o",
+   "par": 4,
+   "cat": "sports",
+   "q": "In what year were the first Winter Olympics held, in Chamonix, France?",
+   "a": 1924,
+   "type": "year",
+   "unit": "year",
+   "fact": "The very first Winter Olympic gold went to an American, speed skater Charles Jewtraw of Lake Placid, N.Y."
+  },
+  {
+   "id": "al4evul1v",
+   "par": 5,
+   "cat": "geo",
+   "q": "In 2008, the town of Bethel, Maine, built a record snowwoman named Olympia. How tall was she, to the nearest foot?",
+   "a": 122,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Her arms were two 30-foot spruce trees, and her eyelashes were eight pairs of skis."
+  },
+  {
+   "id": "amrgnbdlf",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did the movie Home Alone come out?",
+   "a": 1990,
+   "type": "year",
+   "unit": "year",
+   "fact": "It was the No. 1 movie in America for 12 straight weekends."
+  }
+ ]
+}

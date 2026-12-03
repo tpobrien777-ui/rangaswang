@@ -159,6 +159,16 @@
    "type": "year",
    "unit": "year",
    "fact": "Engineer Neil Papworth sent it from a computer to a phone on Dec. 3, 1992."
+  },
+  {
+   "id": "aif4ru783",
+   "par": 4,
+   "cat": "history",
+   "q": "How many of today's pennies (made since 1983) does it take to make one pound?",
+   "a": 181,
+   "type": "number",
+   "unit": "pennies",
+   "fact": "A modern penny is 97.5% zinc under a thin copper coat."
   }
  ]
 }
