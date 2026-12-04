@@ -3,14 +3,15 @@
  "theme": "Nature's Records",
  "holes": [
   {
-   "id": "acna8qj8d",
+   "id": "ajc9shky4",
    "par": 4,
-   "cat": "geo",
-   "q": "How tall is Hyperion, a California coast redwood and the world's tallest known living tree, in feet?",
-   "a": 380,
+   "cat": "news",
+   "q": "Nobody has won the Mega Millions jackpot since July. To the nearest million, how many million dollars was the estimated jackpot for Friday's Dec. 4 drawing?",
+   "a": 734,
    "type": "number",
-   "unit": "feet",
-   "fact": "Its exact spot in Redwood National Park is kept secret, and hiking to it can bring a $5,000 fine."
+   "unit": "million $",
+   "fact": "Friday's drawing was the 37th in a row without a jackpot winner, and the cash option was about $311 million.",
+   "src": "https://www.yahoo.com/news/us/articles/mega-millions-jackpot-reaches-734-195630960.html"
   },
   {
    "id": "ateg8ik5a",

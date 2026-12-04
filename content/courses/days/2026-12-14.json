@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-14",
+ "theme": "Deck the Halls",
+ "holes": [
+  {
+   "id": "amo5nbmum",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did President Calvin Coolidge light the first National Christmas Tree in Washington, D.C.?",
+   "a": 1923,
+   "type": "year",
+   "unit": "year",
+   "fact": "The 48-foot fir was a gift from Coolidge's home state of Vermont.",
+   "src": "https://www.nps.gov/whho/learn/historyculture/1923-national-christmas-tree.htm"
+  },
+  {
+   "id": "ajimhnmot",
+   "par": 5,
+   "cat": "pop",
+   "q": "In National Lampoon's Christmas Vacation, Clark Griswold brags about covering his house in how many imported Italian twinkle lights?",
+   "a": 25000,
+   "type": "number",
+   "unit": "lights",
+   "fact": "And when he first plugged them in, not a single one lit up."
+  },
+  {
+   "id": "azawavwxz",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did the movie A Christmas Story, with Ralphie and his Red Ryder BB gun, come out?",
+   "a": 1983,
+   "type": "year",
+   "unit": "year",
+   "fact": "Cable TV has aired a 24-hour marathon of it every Christmas since 1997."
+  }
+ ]
+}

@@ -169,6 +169,16 @@
    "type": "number",
    "unit": "pennies",
    "fact": "A modern penny is 97.5% zinc under a thin copper coat."
+  },
+  {
+   "id": "acna8qj8d",
+   "par": 4,
+   "cat": "geo",
+   "q": "How tall is Hyperion, a California coast redwood and the world's tallest known living tree, in feet?",
+   "a": 380,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Its exact spot in Redwood National Park is kept secret, and hiking to it can bring a $5,000 fine."
   }
  ]
 }
