@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-15",
+ "theme": "Wild Kingdom",
+ "holes": [
+  {
+   "id": "aezeh4zzz",
+   "par": 4,
+   "cat": "geo",
+   "q": "The blue whale is the largest animal ever known. According to NOAA, the biggest blue whales can grow up to how many feet long?",
+   "a": 110,
+   "type": "number",
+   "unit": "feet",
+   "fact": "The biggest can weigh up to 330,000 pounds and eat up to 6 tons of krill a day.",
+   "src": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  {
+   "id": "a9grhqot1",
+   "par": 5,
+   "cat": "geo",
+   "q": "Counting every trip, about how many miles do a hive's bees fly to make one pound of honey?",
+   "a": 55000,
+   "type": "number",
+   "unit": "miles",
+   "fact": "They visit about two million flowers for that pound, and one worker bee makes only 1/12 of a teaspoon in her whole life.",
+   "src": "https://honey.com/newsroom/presskit/honey-trivia"
+  },
+  {
+   "id": "af904qgl2",
+   "par": 3,
+   "cat": "geo",
+   "q": "Starting from a standstill, how many miles per hour can a cheetah reach in just 2.5 seconds?",
+   "a": 45,
+   "type": "number",
+   "unit": "mph",
+   "fact": "Its top speed is 60 to 70 mph, but it can hold that for only about 300 yards.",
+   "src": "https://www.nationalzoo.si.edu/node/6886"
+  }
+ ]
+}

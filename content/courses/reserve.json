@@ -179,6 +179,16 @@
    "type": "number",
    "unit": "feet",
    "fact": "Its exact spot in Redwood National Park is kept secret, and hiking to it can bring a $5,000 fine."
+  },
+  {
+   "id": "amd1pibcl",
+   "par": 4,
+   "cat": "geo",
+   "q": "Pittsburgh is called the City of Bridges. How many bridges does it have?",
+   "a": 446,
+   "type": "number",
+   "unit": "bridges",
+   "fact": "That's more than Venice, Italy."
   }
  ]
 }

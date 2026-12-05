@@ -3,14 +3,15 @@
  "theme": "The Sunday Major",
  "holes": [
   {
-   "id": "amd1pibcl",
+   "id": "a2ntlds3i",
    "par": 4,
-   "cat": "geo",
-   "q": "Pittsburgh is called the City of Bridges. How many bridges does it have?",
-   "a": 446,
+   "cat": "news",
+   "q": "World records have been tumbling at the short-course swimming world championships in Beijing. How many world records were set in the first four days of the six-day meet?",
+   "a": 23,
    "type": "number",
-   "unit": "bridges",
-   "fact": "That's more than Venice, Italy."
+   "unit": "world records",
+   "fact": "Five fell on Friday alone, two of them in a single race, and the meet is chasing the 30 set at the last edition in 2024.",
+   "src": "https://www.wftv.com/sports/world-records-tally/T3KRJ3EG546UBDWLIWSPMVDI7Y/"
   },
   {
    "id": "a7c3yburs",
