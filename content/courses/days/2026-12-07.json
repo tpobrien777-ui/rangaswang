@@ -3,14 +3,15 @@
  "theme": "Cookies & Carols",
  "holes": [
   {
-   "id": "am1tqqiyl",
+   "id": "axuumxehk",
    "par": 4,
-   "cat": "pop",
-   "q": "In what year did Ruth Wakefield invent the chocolate chip cookie at Massachusetts's Toll House Inn?",
-   "a": 1938,
+   "cat": "news",
+   "q": "Georgia beat Texas 34-17 on Saturday in the last SEC Championship Game ever played. In what year was the first one?",
+   "a": 1992,
    "type": "year",
    "unit": "year",
-   "fact": "She let Nestlé print her recipe on its packages in exchange for a lifetime supply of chocolate."
+   "fact": "The SEC was the first conference to split into two divisions and stage a title game, and Saturday's was the 35th.",
+   "src": "https://www.ajc.com/sports/2026/12/georgia-beats-texas-in-sec-championship/"
   },
   {
    "id": "a9ol8ivps",

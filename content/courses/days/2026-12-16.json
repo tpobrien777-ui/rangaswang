@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-16",
+ "theme": "Desk Drawer",
+ "holes": [
+  {
+   "id": "aoyuottrc",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did Post-it Notes go on sale across the U.S.?",
+   "a": 1980,
+   "type": "year",
+   "unit": "year",
+   "fact": "They grew out of a 1968 glue experiment that came out too weak, and sat unused for years.",
+   "src": "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut"
+  },
+  {
+   "id": "a64c30ay5",
+   "par": 5,
+   "cat": "pop",
+   "q": "How many staples are in one full strip of standard Swingline staples?",
+   "a": 210,
+   "type": "number",
+   "unit": "staples",
+   "fact": "A standard box of 5,000 holds about 24 strips.",
+   "src": "https://www.staples.com/Swingline-Standard-Staples-1-4/product_112284"
+  },
+  {
+   "id": "a1uijxhts",
+   "par": 3,
+   "cat": "pop",
+   "q": "How many sheets of paper are in a standard ream of printer paper?",
+   "a": 500,
+   "type": "number",
+   "unit": "sheets",
+   "fact": "A standard case holds 10 reams, or 5,000 sheets."
+  }
+ ]
+}

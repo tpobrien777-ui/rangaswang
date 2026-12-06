@@ -189,6 +189,16 @@
    "type": "number",
    "unit": "bridges",
    "fact": "That's more than Venice, Italy."
+  },
+  {
+   "id": "am1tqqiyl",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did Ruth Wakefield invent the chocolate chip cookie at Massachusetts's Toll House Inn?",
+   "a": 1938,
+   "type": "year",
+   "unit": "year",
+   "fact": "She let Nestlé print her recipe on its packages in exchange for a lifetime supply of chocolate."
   }
  ]
 }
