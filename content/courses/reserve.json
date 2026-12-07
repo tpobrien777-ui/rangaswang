@@ -199,6 +199,16 @@
    "type": "year",
    "unit": "year",
    "fact": "She let Nestlé print her recipe on its packages in exchange for a lifetime supply of chocolate."
+  },
+  {
+   "id": "ay6t7w5vb",
+   "par": 4,
+   "cat": "geo",
+   "q": "How many acres is New York's Central Park?",
+   "a": 843,
+   "type": "number",
+   "unit": "acres",
+   "fact": "It's bigger than the whole country of Monaco."
   }
  ]
 }

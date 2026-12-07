@@ -3,14 +3,15 @@
  "theme": "Map Room",
  "holes": [
   {
-   "id": "ay6t7w5vb",
+   "id": "al65vcwpr",
    "par": 4,
-   "cat": "geo",
-   "q": "How many acres is New York's Central Park?",
-   "a": 843,
+   "cat": "news",
+   "q": "Justin Jefferson caught 13 passes as the Vikings beat the Panthers 30-17 on Sunday. How many receiving yards did he finish with?",
+   "a": 219,
    "type": "number",
-   "unit": "acres",
-   "fact": "It's bigger than the whole country of Monaco."
+   "unit": "yards",
+   "fact": "He was at 224 before his last catch lost 5 yards, which cost him a Vikings single-game record.",
+   "src": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers"
   },
   {
    "id": "a9mvosufi",

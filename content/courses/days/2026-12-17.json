@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-17",
+ "theme": "Road Trip",
+ "holes": [
+  {
+   "id": "ak94jl7j6",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the first drive-in movie theater open, in Camden, New Jersey?",
+   "a": 1933,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its inventor tested the idea by nailing a sheet to trees and putting a projector on his car's hood.",
+   "src": "https://www.history.com/this-day-in-history/june-6/first-drive-in-movie-theater-opens"
+  },
+  {
+   "id": "a6zx77q6o",
+   "par": 5,
+   "cat": "geo",
+   "q": "Iowa 80 in Walcott, Iowa, calls itself the world's largest truck stop. How many truck parking spots does it have?",
+   "a": 900,
+   "type": "number",
+   "unit": "spots",
+   "fact": "It has been open 24 hours a day since 1964 and has never closed its doors.",
+   "src": "https://iowa80truckstop.com/about-iowa-80/"
+  },
+  {
+   "id": "ayah9d03d",
+   "par": 3,
+   "cat": "geo",
+   "q": "How many feet tall is the Gateway Arch in St. Louis?",
+   "a": 630,
+   "type": "number",
+   "unit": "feet",
+   "fact": "It's exactly as wide at its base as it is tall, making it the tallest arch in the world.",
+   "src": "https://www.nps.gov/jeff/planyourvisit/arch-height.htm"
+  }
+ ]
+}
