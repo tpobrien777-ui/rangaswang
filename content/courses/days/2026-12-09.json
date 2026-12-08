@@ -3,14 +3,15 @@
  "theme": "Game Day",
  "holes": [
   {
-   "id": "axhzemjdz",
+   "id": "ai4gtgxjy",
    "par": 4,
-   "cat": "sports",
-   "q": "How many fans does Michigan Stadium, the Big House, officially hold?",
-   "a": 107601,
+   "cat": "news",
+   "q": "NASA unveiled the first images from its new Roman Space Telescope on Monday. To the nearest foot, how long is the telescope?",
+   "a": 42,
    "type": "number",
-   "unit": "fans",
-   "fact": "It's the largest stadium in the United States."
+   "unit": "feet",
+   "fact": "Its 300-megapixel camera can capture a patch of sky 200 times bigger than Hubble sees in one shot.",
+   "src": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
   },
   {
    "id": "a1dznwny0",

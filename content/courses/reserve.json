@@ -209,6 +209,16 @@
    "type": "number",
    "unit": "acres",
    "fact": "It's bigger than the whole country of Monaco."
+  },
+  {
+   "id": "axhzemjdz",
+   "par": 4,
+   "cat": "sports",
+   "q": "How many fans does Michigan Stadium, the Big House, officially hold?",
+   "a": 107601,
+   "type": "number",
+   "unit": "fans",
+   "fact": "It's the largest stadium in the United States."
   }
  ]
 }

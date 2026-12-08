@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "theme": "Heavy Metal",
+ "holes": [
+  {
+   "id": "ab4zst48d",
+   "par": 4,
+   "cat": "history",
+   "q": "Union Pacific's Big Boy, built in 1941, is the largest steam locomotive ever made. To the nearest foot, how long is it with its tender?",
+   "a": 133,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Fully loaded, engine and tender weigh about 1.2 million pounds, and No. 4014 still runs today.",
+   "src": "https://www.up.com/heritage/steam/4014/"
+  },
+  {
+   "id": "awrrx88ca",
+   "par": 5,
+   "cat": "geo",
+   "q": "A Caterpillar 797F, one of the biggest mining trucks in the world, can haul how many tons in a single load?",
+   "a": 400,
+   "type": "number",
+   "unit": "tons",
+   "fact": "That's roughly the weight of 200 cars dumped out in one go.",
+   "src": "https://www.cat.com/en_US/products/new/equipment/off-highway-trucks/mining-trucks/18093014.html"
+  },
+  {
+   "id": "ah179ggjw",
+   "par": 3,
+   "cat": "geo",
+   "q": "How many feet long is a U.S. Navy Nimitz-class aircraft carrier?",
+   "a": 1092,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Stood on end, it would be taller than the Eiffel Tower.",
+   "src": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+  }
+ ]
+}
