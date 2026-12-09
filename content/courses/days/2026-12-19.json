@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-19",
+ "theme": "Up, Up and Away",
+ "holes": [
+  {
+   "id": "axeg8it5m",
+   "par": 4,
+   "cat": "history",
+   "q": "People first took flight aboard a hot air balloon that drifted over Paris. In what year?",
+   "a": 1783,
+   "type": "year",
+   "unit": "year",
+   "fact": "Benjamin Franklin was in the crowd watching the 25-minute flight, 120 years before the Wright brothers."
+  },
+  {
+   "id": "anvae0fcr",
+   "par": 5,
+   "cat": "pop",
+   "q": "The Airbus A380 is the world’s biggest passenger jet. What’s the most passengers it’s certified to carry at once?",
+   "a": 853,
+   "type": "number",
+   "unit": "passengers",
+   "fact": "Most airlines seat only about 500, using the extra room for lounges, bars and even showers.",
+   "src": "https://www.airbus.com/sites/g/files/jlcbta136/files/2022-01/EN-Airbus-A380-Facts-and-Figures-January-2022.pdf"
+  },
+  {
+   "id": "akile8j7e",
+   "par": 3,
+   "cat": "geo",
+   "q": "How many miles up is the Kármán line, the most common boundary for where space begins, to the nearest mile?",
+   "a": 62,
+   "type": "number",
+   "unit": "miles",
+   "fact": "NASA and the U.S. military award astronaut wings at just 50 miles, so where space starts depends on who you ask.",
+   "src": "https://www.britannica.com/science/Karman-line"
+  }
+ ]
+}

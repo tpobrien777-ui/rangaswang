@@ -219,6 +219,16 @@
    "type": "number",
    "unit": "fans",
    "fact": "It's the largest stadium in the United States."
+  },
+  {
+   "id": "a72z5fdwy",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the world's first cash machine (ATM) open, at a bank in London?",
+   "a": 1967,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its first user was the comic actor Reg Varney, and the most you could take out was £10."
   }
  ]
 }

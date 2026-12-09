@@ -3,14 +3,15 @@
  "theme": "Throwback Thursday",
  "holes": [
   {
-   "id": "a72z5fdwy",
+   "id": "azhubnrz0",
    "par": 4,
-   "cat": "history",
-   "q": "In what year did the world's first cash machine (ATM) open, at a bank in London?",
-   "a": 1967,
-   "type": "year",
-   "unit": "year",
-   "fact": "Its first user was the comic actor Reg Varney, and the most you could take out was £10."
+   "cat": "news",
+   "q": "Phillips just set a U.S. record for a watch auction, selling all 196 watches in New York. To the nearest million, how many million dollars did it bring in?",
+   "a": 110,
+   "type": "number",
+   "unit": "million $",
+   "fact": "That’s $110.1 million, and 22 of the watches went for more than $1 million each.",
+   "src": "https://www.jckonline.com/editorial-article/phillips-us-watch-auction-record/"
   },
   {
    "id": "af07o7cpa",
