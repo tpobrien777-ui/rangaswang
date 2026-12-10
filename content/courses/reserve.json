@@ -229,6 +229,16 @@
    "type": "year",
    "unit": "year",
    "fact": "Its first user was the comic actor Reg Varney, and the most you could take out was £10."
+  },
+  {
+   "id": "aag6w09u7",
+   "par": 4,
+   "cat": "history",
+   "q": "Mr. Potato Head became the first toy ever advertised on TV. In what year?",
+   "a": 1952,
+   "type": "year",
+   "unit": "year",
+   "fact": "The first kits came with just face parts. Kids had to supply their own real potato."
   }
  ]
 }

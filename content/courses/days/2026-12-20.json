@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-20",
+ "theme": "The Speed Major",
+ "holes": [
+  {
+   "id": "ave3j1sfe",
+   "par": 4,
+   "cat": "sports",
+   "q": "What's the fastest anyone has ever gone on skis, in miles per hour, to the nearest mile per hour?",
+   "a": 159,
+   "type": "number",
+   "unit": "mph",
+   "fact": "France's Simon Billy set the record in 2023, faster than a skydiver falling belly-down at about 120 mph.",
+   "src": "https://www.guinnessworldrecords.com/world-records/63523-fastest-skiing-speed-male"
+  },
+  {
+   "id": "abkqxmi3l",
+   "par": 5,
+   "cat": "sports",
+   "q": "In 1997, the jet-powered Thrust SSC set the land speed record that still stands today. How fast did it go, to the nearest mile per hour?",
+   "a": 763,
+   "type": "number",
+   "unit": "mph",
+   "fact": "It was the first car ever to break the sound barrier, pushed by two jet engines making 50,000 pounds of thrust.",
+   "src": "https://guinnessworldrecords.com/world-records/land-speed-fastest-car"
+  },
+  {
+   "id": "aspx40ndb",
+   "par": 3,
+   "cat": "sports",
+   "q": "Guinness World Records lists Aroldis Chapman's 2010 fastball as the fastest pitch ever thrown in the majors. How fast was it, to the nearest mile per hour?",
+   "a": 106,
+   "type": "number",
+   "unit": "mph",
+   "fact": "At that speed the ball reaches home plate in less than four-tenths of a second.",
+   "src": "https://guinnessworldrecords.com/world-records/fastest-baseball-pitch-male"
+  }
+ ]
+}
