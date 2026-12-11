@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-21",
+ "theme": "Winter Wonderland",
+ "holes": [
+  {
+   "id": "abdtcx34c",
+   "par": 4,
+   "cat": "history",
+   "q": "Frank Zamboni's first ice resurfacer smoothed the rink at his skating rink in Paramount, California. In what year did it start working?",
+   "a": 1949,
+   "type": "year",
+   "unit": "year",
+   "fact": "Before it, three or four workers needed more than an hour to resurface the ice by hand.",
+   "src": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/"
+  },
+  {
+   "id": "ag62gpjey",
+   "par": 5,
+   "cat": "geo",
+   "q": "Washington's Mt. Baker Ski Area holds the U.S. record for the most snow in one season, set in 1998-99. How many inches fell?",
+   "a": 1140,
+   "type": "number",
+   "unit": "inches",
+   "fact": "That's 95 feet of snow, deep enough to bury a nine-story building.",
+   "src": "https://www.mtbaker.us/snow-report/snowfall-statistics"
+  },
+  {
+   "id": "abpfxtn0l",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did Bing Crosby's \"White Christmas\" first come out?",
+   "a": 1942,
+   "type": "year",
+   "unit": "year",
+   "fact": "Guinness lists it as the best-selling single of all time, at an estimated 50 million copies."
+  }
+ ]
+}

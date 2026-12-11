@@ -3,14 +3,15 @@
  "theme": "Sweet Tooth",
  "holes": [
   {
-   "id": "an3vo5pgk",
+   "id": "ajjpyvtvz",
    "par": 4,
-   "cat": "pop",
-   "q": "When Peeps first hit shelves in 1953, they were shaped by hand. How many hours did it take to make one?",
-   "a": 27,
+   "cat": "news",
+   "q": "Magnus, tagged off North Carolina on Dec. 5, is the biggest male great white OCEARCH has ever tagged. How many pounds is he estimated to weigh?",
+   "a": 2215,
    "type": "number",
-   "unit": "hours",
-   "fact": "Today a machine turns out a Peep in about six minutes."
+   "unit": "pounds",
+   "fact": "At 15 feet 11 inches, Magnus beat the old record holder, Contender, by more than two feet.",
+   "src": "https://www.surfer.com/news/great-white-shark-magnus-largest-ever"
   },
   {
    "id": "aqq3dz1ko",

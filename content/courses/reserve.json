@@ -239,6 +239,16 @@
    "type": "year",
    "unit": "year",
    "fact": "The first kits came with just face parts. Kids had to supply their own real potato."
+  },
+  {
+   "id": "an3vo5pgk",
+   "par": 4,
+   "cat": "pop",
+   "q": "When Peeps first hit shelves in 1953, they were shaped by hand. How many hours did it take to make one?",
+   "a": 27,
+   "type": "number",
+   "unit": "hours",
+   "fact": "Today a machine turns out a Peep in about six minutes."
   }
  ]
 }
