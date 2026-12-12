@@ -249,6 +249,16 @@
    "type": "number",
    "unit": "hours",
    "fact": "Today a machine turns out a Peep in about six minutes."
+  },
+  {
+   "id": "azxahtm2o",
+   "par": 4,
+   "cat": "sports",
+   "q": "In what year were the first Winter Olympics held, in Chamonix, France?",
+   "a": 1924,
+   "type": "year",
+   "unit": "year",
+   "fact": "The very first Winter Olympic gold went to an American, speed skater Charles Jewtraw of Lake Placid, N.Y."
   }
  ]
 }

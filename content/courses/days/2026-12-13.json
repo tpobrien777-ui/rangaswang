@@ -3,14 +3,15 @@
  "theme": "The Winter Major",
  "holes": [
   {
-   "id": "azxahtm2o",
+   "id": "a8r493acq",
    "par": 4,
-   "cat": "sports",
-   "q": "In what year were the first Winter Olympics held, in Chamonix, France?",
-   "a": 1924,
+   "cat": "news",
+   "q": "Chicago has now gone longer than ever recorded without its first snow of the season. The old record for latest first snow, Dec. 5, was set in what year?",
+   "a": 1999,
    "type": "year",
    "unit": "year",
-   "fact": "The very first Winter Olympic gold went to an American, speed skater Charles Jewtraw of Lake Placid, N.Y."
+   "fact": "Chicago's first measurable snow usually falls around Oct. 31. This year's last one fell back on March 18.",
+   "src": "https://www.foxweather.com/weather-news/el-nino-winter-snowiest-cities-first-measureable-snow-december-2026"
   },
   {
    "id": "al4evul1v",

@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-22",
+ "theme": "Body Basics",
+ "holes": [
+  {
+   "id": "an0ywdb9j",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did surgeons perform the first human heart transplant?",
+   "a": 1967,
+   "type": "year",
+   "unit": "year",
+   "fact": "Christiaan Barnard did it in Cape Town, South Africa, and his patient lived 18 more days."
+  },
+  {
+   "id": "ajwo4perm",
+   "par": 5,
+   "cat": "geo",
+   "q": "About how many hairs are on the average person's head?",
+   "a": 100000,
+   "type": "number",
+   "unit": "hairs",
+   "fact": "It's normal to shed 50 to 100 of them every single day.",
+   "src": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+  },
+  {
+   "id": "an9c5tq0m",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year was Jonas Salk's polio vaccine announced as safe and effective?",
+   "a": 1955,
+   "type": "year",
+   "unit": "year",
+   "fact": "Salk never patented it. Asked who owned it, he said, \"Could you patent the sun?\""
+  }
+ ]
+}
