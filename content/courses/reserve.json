@@ -259,6 +259,17 @@
    "type": "year",
    "unit": "year",
    "fact": "The very first Winter Olympic gold went to an American, speed skater Charles Jewtraw of Lake Placid, N.Y."
+  },
+  {
+   "id": "amo5nbmum",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did President Calvin Coolidge light the first National Christmas Tree in Washington, D.C.?",
+   "a": 1923,
+   "type": "year",
+   "unit": "year",
+   "fact": "The 48-foot fir was a gift from Coolidge's home state of Vermont.",
+   "src": "https://www.nps.gov/whho/learn/historyculture/1923-national-christmas-tree.htm"
   }
  ]
 }

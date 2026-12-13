@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-23",
+ "theme": "Cold Hard Cash",
+ "holes": [
+  {
+   "id": "af0z4q5od",
+   "par": 4,
+   "cat": "history",
+   "q": "Diners Club handed out the first general-purpose credit card after its founder forgot his wallet at a New York restaurant. In what year?",
+   "a": 1950,
+   "type": "year",
+   "unit": "year",
+   "fact": "At first the card worked only for paying restaurant bills.",
+   "src": "https://www.dinersclub.com/about-us/history"
+  },
+  {
+   "id": "alyk1m9xg",
+   "par": 5,
+   "cat": "pop",
+   "q": "How many times can you fold a U.S. bill forward and then back before it finally tears?",
+   "a": 4000,
+   "type": "number",
+   "unit": "double folds",
+   "fact": "Bills are 75% cotton and 25% linen, so they're more like fabric than paper.",
+   "src": "https://www.bep.gov/currency/faqs"
+  },
+  {
+   "id": "argwjlnpc",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did Congress create the U.S. Mint, in Philadelphia?",
+   "a": 1792,
+   "type": "year",
+   "unit": "year",
+   "fact": "Philadelphia was the nation's capital then, so the Mint was built right in the seat of government."
+  }
+ ]
+}

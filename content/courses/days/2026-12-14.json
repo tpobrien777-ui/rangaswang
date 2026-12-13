@@ -3,15 +3,15 @@
  "theme": "Deck the Halls",
  "holes": [
   {
-   "id": "amo5nbmum",
+   "id": "af9qfet0j",
    "par": 4,
-   "cat": "history",
-   "q": "In what year did President Calvin Coolidge light the first National Christmas Tree in Washington, D.C.?",
-   "a": 1923,
-   "type": "year",
-   "unit": "year",
-   "fact": "The 48-foot fir was a gift from Coolidge's home state of Vermont.",
-   "src": "https://www.nps.gov/whho/learn/historyculture/1923-national-christmas-tree.htm"
+   "cat": "news",
+   "q": "Ohio State's Jeremiah Smith won the Heisman Trophy on Saturday after catching 94 passes and 20 touchdowns this season. How many receiving yards did he finish with?",
+   "a": 1572,
+   "type": "number",
+   "unit": "yards",
+   "fact": "That's about 131 yards a game, and he won the vote by 497 points.",
+   "src": "https://www.ncaa.com/news/football/article/2026-12-12/ohio-states-jeremiah-smith-wins-2026-heisman-trophy"
   },
   {
    "id": "ajimhnmot",
