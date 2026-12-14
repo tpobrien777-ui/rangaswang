@@ -3,15 +3,15 @@
  "theme": "Wild Kingdom",
  "holes": [
   {
-   "id": "aezeh4zzz",
+   "id": "ayfpgp332",
    "par": 4,
-   "cat": "geo",
-   "q": "The blue whale is the largest animal ever known. According to NOAA, the biggest blue whales can grow up to how many feet long?",
-   "a": 110,
+   "cat": "news",
+   "q": "Army beat Navy 27-24 on Saturday at MetLife Stadium, near New York. Counting that one, how many times have the two academies played each other in football?",
+   "a": 127,
    "type": "number",
-   "unit": "feet",
-   "fact": "The biggest can weigh up to 330,000 pounds and eat up to 6 tons of krill a day.",
-   "src": "https://www.fisheries.noaa.gov/species/blue-whale"
+   "unit": "games",
+   "fact": "Navy still leads the rivalry 64-56-7, and Saturday's crowd was 82,312.",
+   "src": "https://www.foxsports.com/stories/college-football/cade-hellums-and-army-beat-navy-2724-in-a-highscoring-offensive-showcase-game"
   },
   {
    "id": "a9grhqot1",

@@ -270,6 +270,17 @@
    "unit": "year",
    "fact": "The 48-foot fir was a gift from Coolidge's home state of Vermont.",
    "src": "https://www.nps.gov/whho/learn/historyculture/1923-national-christmas-tree.htm"
+  },
+  {
+   "id": "aezeh4zzz",
+   "par": 4,
+   "cat": "geo",
+   "q": "The blue whale is the largest animal ever known. According to NOAA, the biggest blue whales can grow up to how many feet long?",
+   "a": 110,
+   "type": "number",
+   "unit": "feet",
+   "fact": "The biggest can weigh up to 330,000 pounds and eat up to 6 tons of krill a day.",
+   "src": "https://www.fisheries.noaa.gov/species/blue-whale"
   }
  ]
 }

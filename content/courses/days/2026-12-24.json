@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "theme": "Night Before Christmas",
+ "holes": [
+  {
+   "id": "atj1snmdp",
+   "par": 4,
+   "cat": "history",
+   "q": "NORAD's Santa tracker began after a newspaper ad printed the wrong phone number and kids reached a military command center instead. In what year?",
+   "a": 1955,
+   "type": "year",
+   "unit": "year",
+   "fact": "Col. Harry Shoup picked up, played along as Santa, and had his staff give kids Santa's location all night.",
+   "src": "https://airandspace.si.edu/stories/editorial/yes-norad-says-there-santa-claus"
+  },
+  {
+   "id": "akucqkvaf",
+   "par": 5,
+   "cat": "pop",
+   "q": "In 2013, the Texas A&M Traditions Club built the world's largest gingerbread house, 60 feet long, in Bryan, Texas. To the nearest million, how many calories went into it?",
+   "a": 36,
+   "type": "number",
+   "unit": "million calories",
+   "fact": "The edible house had more than 39,000 cubic feet inside and raised over $150,000 for a children's hospital.",
+   "src": "https://www.guinnessworldrecords.com/news/charity/2013/12/largest-gingerbread-house-for-charity-gets-us-in-the-christmas-spirit-53619-53970-53973"
+  },
+  {
+   "id": "ah3vbwnqy",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did A Charlie Brown Christmas first air on TV?",
+   "a": 1965,
+   "type": "year",
+   "unit": "year",
+   "fact": "CBS executives expected a flop, but it won an Emmy and a Peabody. It has been a holiday staple ever since.",
+   "src": "https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas"
+  }
+ ]
+}
