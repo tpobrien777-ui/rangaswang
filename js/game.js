@@ -460,12 +460,17 @@ function finish(){
   Scene.react(d < 0 ? 'celebrate' : d === 0 ? 'shrug' : 'sulk');
   loadBoards();
 }
+// Group chats don't render markdown, so bold uses Unicode sans-serif bold letters and digits.
+const boldTxt = s => s.replace(/[A-Za-z0-9]/g, c => {
+  const n = c.charCodeAt(0);
+  return String.fromCodePoint(n <= 57 ? 0x1D7EC + n - 48 : n <= 90 ? 0x1D5D4 + n - 65 : 0x1D5EE + n - 97);
+});
 function shareText(){
   const r = R(), d = roundToPar(r), st = streakNow();
   const keys = ['1️⃣','2️⃣','3️⃣'];
   const lines = r.holes.map((h, i) => `${keys[i]} ${h.shots.map(s => ZEMO[s.zone]).join('')}${h.holed ? '' : '✖'}  ${holeScore(h)} on a par ${h.par} · ${holeName(h)}`);
   const code = `${r.holes.map(holeScore).join('')}-${TODAY.slice(5, 7)}${TODAY.slice(8, 10)}${save.name && save.name !== 'Rookie' ? '-' + encodeURIComponent(save.name) : ''}`;
-  const score = `🏌️ Shot ${roundStrokes(r)} on a par ${coursePar()}: ${d === 0 ? 'even par' : `${toParTxt(d)} (${toParWords(d)})`}`;
+  const score = `🏌️ ${boldTxt(`Shot ${roundStrokes(r)} on a par ${coursePar()}: ${d === 0 ? 'even par' : `${toParTxt(d)} (${toParWords(d)})`}`)}`;
   return [`RangaSwang No. ${NO}`, score, '', ...lines, ...(st >= 2 ? [`🔥 ${st}-day streak`] : []), '', `Beat me: ${PLAY_URL}?vs=${code}`].join('\n');
 }
 const canNativeShare = () => !!navigator.share && matchMedia('(pointer: coarse)').matches;
