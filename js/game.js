@@ -470,7 +470,7 @@ function shareText(){
   const keys = ['1️⃣','2️⃣','3️⃣'];
   const lines = r.holes.map((h, i) => `${keys[i]} ${h.shots.map(s => ZEMO[s.zone]).join('')}${h.holed ? '' : '✖'}  ${holeScore(h)} on a par ${h.par} · ${holeName(h)}`);
   const code = `${r.holes.map(holeScore).join('')}-${TODAY.slice(5, 7)}${TODAY.slice(8, 10)}${save.name && save.name !== 'Rookie' ? '-' + encodeURIComponent(save.name) : ''}`;
-  const score = `🏌️ ${boldTxt(`Shot ${roundStrokes(r)} on a par ${coursePar()}: ${d === 0 ? 'even par' : `${toParTxt(d)} (${toParWords(d)})`}`)}`;
+  const score = `🏌️ ${boldTxt(String(roundStrokes(r)))} strokes · ${d === 0 ? 'even par' : `${boldTxt(String(Math.abs(d)))} ${d < 0 ? 'under' : 'over'} par`}`;
   return [`RangaSwang No. ${NO}`, score, '', ...lines, ...(st >= 2 ? [`🔥 ${st}-day streak`] : []), '', `Beat me: ${PLAY_URL}?vs=${code}`].join('\n');
 }
 const canNativeShare = () => !!navigator.share && matchMedia('(pointer: coarse)').matches;
