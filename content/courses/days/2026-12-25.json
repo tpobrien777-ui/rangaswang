@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "theme": "Christmas Morning",
+ "holes": [
+  {
+   "id": "ai46phfh6",
+   "par": 4,
+   "cat": "sports",
+   "q": "In what year did the NBA play its first game on Christmas Day?",
+   "a": 1947,
+   "type": "year",
+   "unit": "year",
+   "fact": "That was the league's second season, and it has played on Christmas nearly every year since.",
+   "src": "https://en.wikipedia.org/wiki/NBA_Christmas_games"
+  },
+  {
+   "id": "ak7az5fje",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year did Christmas become a U.S. federal holiday?",
+   "a": 1870,
+   "type": "year",
+   "unit": "year",
+   "fact": "Ulysses S. Grant signed it into law the same day as New Year's, the Fourth of July and Thanksgiving.",
+   "src": "https://time.com/4608452/christmas-america-national-holiday/"
+  },
+  {
+   "id": "auw9y07i8",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year was the book The Elf on the Shelf first published?",
+   "a": 2005,
+   "type": "year",
+   "unit": "year",
+   "fact": "A Georgia mother and daughter self-published it after big publishers passed."
+  }
+ ]
+}

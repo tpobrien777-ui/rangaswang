@@ -281,6 +281,17 @@
    "unit": "feet",
    "fact": "The biggest can weigh up to 330,000 pounds and eat up to 6 tons of krill a day.",
    "src": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  {
+   "id": "aoyuottrc",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did Post-it Notes go on sale across the U.S.?",
+   "a": 1980,
+   "type": "year",
+   "unit": "year",
+   "fact": "They grew out of a 1968 glue experiment that came out too weak, and sat unused for years.",
+   "src": "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut"
   }
  ]
 }
