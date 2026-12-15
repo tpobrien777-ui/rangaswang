@@ -468,10 +468,9 @@ const boldTxt = s => s.replace(/[A-Za-z0-9]/g, c => {
 function shareText(){
   const r = R(), d = roundToPar(r), st = streakNow();
   const keys = ['1️⃣','2️⃣','3️⃣'];
-  const lines = r.holes.map((h, i) => `${keys[i]} ${h.shots.map(s => ZEMO[s.zone]).join('')}${h.holed ? '' : '✖'}  ${holeScore(h)} on a par ${h.par} · ${holeName(h)}`);
+  const lines = r.holes.map((h, i) => `${keys[i]} ${h.shots.map(s => ZEMO[s.zone]).join('')}${h.holed ? '' : '✖'} ${holeName(h)}`);
   const code = `${r.holes.map(holeScore).join('')}-${TODAY.slice(5, 7)}${TODAY.slice(8, 10)}${save.name && save.name !== 'Rookie' ? '-' + encodeURIComponent(save.name) : ''}`;
-  const score = `🏌️ ${boldTxt(String(roundStrokes(r)))} strokes (${boldTxt(toParTxt(d))}) · ${toParWords(d).replace('Even', 'even')}`;
-  return [`RangaSwang No. ${NO}`, score, '', ...lines, ...(st >= 2 ? [`🔥 ${st}-day streak`] : []), '', `Beat me: ${PLAY_URL}?vs=${code}`].join('\n');
+  return [`RangaSwang No. ${NO} · ${boldTxt(toParWords(d).replace('Even par', 'Even'))}${st >= 2 ? ' · 🔥' + st : ''}`, ...lines, `Beat me: ${PLAY_URL}?vs=${code}`].join('\n');
 }
 const canNativeShare = () => !!navigator.share && matchMedia('(pointer: coarse)').matches;
 async function doShare(){
