@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "theme": "Unwrapped",
+ "holes": [
+  {
+   "id": "a9k6zbevp",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year was Bubble Wrap invented?",
+   "a": 1957,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its inventors were trying to make textured wallpaper. It caught on as packaging only when IBM used it to ship computers.",
+   "src": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+  },
+  {
+   "id": "a2ahyagyc",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year did the U.S. Post Office start delivering packages by parcel post?",
+   "a": 1913,
+   "type": "year",
+   "unit": "year",
+   "fact": "A year later, an Idaho family mailed their young daughter 73 miles to her grandparents with 53 cents in stamps on her coat.",
+   "src": "https://www.history.com/articles/mailing-children-post-office"
+  },
+  {
+   "id": "ajzedq6k6",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did FedEx, then called Federal Express, deliver its first packages?",
+   "a": 1973,
+   "type": "year",
+   "unit": "year",
+   "fact": "On that first night it carried just 186 packages to 25 cities.",
+   "src": "https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future"
+  }
+ ]
+}

@@ -292,6 +292,17 @@
    "unit": "year",
    "fact": "They grew out of a 1968 glue experiment that came out too weak, and sat unused for years.",
    "src": "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut"
+  },
+  {
+   "id": "ak94jl7j6",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the first drive-in movie theater open, in Camden, New Jersey?",
+   "a": 1933,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its inventor tested the idea by nailing a sheet to trees and putting a projector on his car's hood.",
+   "src": "https://www.history.com/this-day-in-history/june-6/first-drive-in-movie-theater-opens"
   }
  ]
 }

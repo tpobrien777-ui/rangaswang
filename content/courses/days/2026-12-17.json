@@ -3,15 +3,15 @@
  "theme": "Road Trip",
  "holes": [
   {
-   "id": "ak94jl7j6",
+   "id": "a1aqtmk98",
    "par": 4,
-   "cat": "history",
-   "q": "In what year did the first drive-in movie theater open, in Camden, New Jersey?",
-   "a": 1933,
-   "type": "year",
-   "unit": "year",
-   "fact": "Its inventor tested the idea by nailing a sheet to trees and putting a projector on his car's hood.",
-   "src": "https://www.history.com/this-day-in-history/june-6/first-drive-in-movie-theater-opens"
+   "cat": "news",
+   "q": "Bangor, Maine, just broke a daily heat record for the second day in a row. What was its high on Tuesday, Dec. 15, in °F?",
+   "a": 59,
+   "type": "number",
+   "unit": "°F",
+   "fact": "That smashed the old Dec. 15 record of 55°F, set in 2008, a day after Monday's 56°F broke a record too.",
+   "src": "https://www.bangordailynews.com/2026/12/15/bangor/bangor-breaks-heat-records/"
   },
   {
    "id": "a6zx77q6o",
