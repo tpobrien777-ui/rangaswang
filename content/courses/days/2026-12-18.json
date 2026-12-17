@@ -3,15 +3,15 @@
  "theme": "Heavy Metal",
  "holes": [
   {
-   "id": "ab4zst48d",
+   "id": "ahq94bavd",
    "par": 4,
-   "cat": "history",
-   "q": "Union Pacific's Big Boy, built in 1941, is the largest steam locomotive ever made. To the nearest foot, how long is it with its tender?",
-   "a": 133,
+   "cat": "news",
+   "q": "On Wednesday, Newcastle United announced plans to leave St James' Park, its home for 134 years, for a brand-new stadium. At least how many fans will the new ground hold?",
+   "a": 66000,
    "type": "number",
-   "unit": "feet",
-   "fact": "Fully loaded, engine and tender weigh about 1.2 million pounds, and No. 4014 still runs today.",
-   "src": "https://www.up.com/heritage/steam/4014/"
+   "unit": "fans",
+   "fact": "St James' Park holds about 52,000, but a protected row of 1830s townhouses next door has long blocked any big expansion.",
+   "src": "https://sports.yahoo.com/sports-business/articles/newcastle-announce-plans-66-000-131000080.html"
   },
   {
    "id": "awrrx88ca",

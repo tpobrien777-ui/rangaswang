@@ -303,6 +303,17 @@
    "unit": "year",
    "fact": "Its inventor tested the idea by nailing a sheet to trees and putting a projector on his car's hood.",
    "src": "https://www.history.com/this-day-in-history/june-6/first-drive-in-movie-theater-opens"
+  },
+  {
+   "id": "ab4zst48d",
+   "par": 4,
+   "cat": "history",
+   "q": "Union Pacific's Big Boy, built in 1941, is the largest steam locomotive ever made. To the nearest foot, how long is it with its tender?",
+   "a": 133,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Fully loaded, engine and tender weigh about 1.2 million pounds, and No. 4014 still runs today.",
+   "src": "https://www.up.com/heritage/steam/4014/"
   }
  ]
 }

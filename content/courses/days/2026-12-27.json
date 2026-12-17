@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "theme": "The Giant Major",
+ "holes": [
+  {
+   "id": "a5ehyvc2s",
+   "par": 4,
+   "cat": "geo",
+   "q": "In 2025, an Indiana gardener grew the tallest sunflower on record. To the nearest foot, how tall was it?",
+   "a": 36,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Grown from German seed in Fort Wayne, it smashed a 30-foot record that had stood for more than a decade.",
+   "src": "https://www.guinnessworldrecords.com/world-records/tallest-sunflower"
+  },
+  {
+   "id": "a0tc0yl66",
+   "par": 5,
+   "cat": "geo",
+   "q": "In October 2026, a Rhode Island grower set the record for the heaviest pumpkin ever. How many pounds did it weigh?",
+   "a": 3156,
+   "type": "number",
+   "unit": "pounds",
+   "fact": "It was the first fruit of any kind ever weighed at over 3,000 pounds, about as much as a small car.",
+   "src": "https://www.guinnessworldrecords.com/world-records/heaviest-pumpkin"
+  },
+  {
+   "id": "at5nymujz",
+   "par": 3,
+   "cat": "history",
+   "q": "Robert Wadlow of Alton, Illinois, is the tallest man in recorded history. To the nearest inch, how tall was he, in inches?",
+   "a": 107,
+   "type": "number",
+   "unit": "inches",
+   "fact": "That's 8 feet 11 inches, and his shoes were size 37AA.",
+   "src": "https://www.guinnessworldrecords.com/world-records/tallest-man-ever"
+  }
+ ]
+}
