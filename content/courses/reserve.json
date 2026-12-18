@@ -314,6 +314,16 @@
    "unit": "feet",
    "fact": "Fully loaded, engine and tender weigh about 1.2 million pounds, and No. 4014 still runs today.",
    "src": "https://www.up.com/heritage/steam/4014/"
+  },
+  {
+   "id": "axeg8it5m",
+   "par": 4,
+   "cat": "history",
+   "q": "People first took flight aboard a hot air balloon that drifted over Paris. In what year?",
+   "a": 1783,
+   "type": "year",
+   "unit": "year",
+   "fact": "Benjamin Franklin was in the crowd watching the 25-minute flight, 120 years before the Wright brothers."
   }
  ]
 }

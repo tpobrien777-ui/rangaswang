@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-28",
+ "theme": "Lunch Box",
+ "holes": [
+  {
+   "id": "a70i4nwik",
+   "par": 4,
+   "cat": "pop",
+   "q": "Oscar Mayer's Lunchables, the little trays of crackers, cheese and meat, went on sale nationwide in what year?",
+   "a": 1988,
+   "type": "year",
+   "unit": "year",
+   "fact": "They were dreamed up as a way to sell more bologna.",
+   "src": "https://en.wikipedia.org/wiki/Lunchables"
+  },
+  {
+   "id": "ahsg6jup9",
+   "par": 5,
+   "cat": "pop",
+   "q": "About how many peanuts does it take to make one 12-ounce jar of peanut butter?",
+   "a": 540,
+   "type": "number",
+   "unit": "peanuts",
+   "fact": "By law, anything sold as peanut butter in the U.S. must be at least 90 percent peanuts.",
+   "src": "https://www.nationalpeanutboard.org/news/fun-facts"
+  },
+  {
+   "id": "a7q0gcgdv",
+   "par": 3,
+   "cat": "history",
+   "q": "The first metal lunch box with a painted picture of a TV hero, cowboy Hopalong Cassidy, came out in what year?",
+   "a": 1950,
+   "type": "year",
+   "unit": "year",
+   "fact": "Aladdin sold 600,000 of them the first year, at a pricey $2.39 each.",
+   "src": "https://www.thehenryford.org/collections/explore/articles/lunchbox-fandom"
+  }
+ ]
+}

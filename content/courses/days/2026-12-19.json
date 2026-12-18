@@ -3,14 +3,15 @@
  "theme": "Up, Up and Away",
  "holes": [
   {
-   "id": "axeg8it5m",
+   "id": "acplnv203",
    "par": 4,
-   "cat": "history",
-   "q": "People first took flight aboard a hot air balloon that drifted over Paris. In what year?",
-   "a": 1783,
+   "cat": "news",
+   "q": "A tiny Colorado shrew was just named the first new U.S. land mammal in decades. In what year was the last one, a pocket mouse, discovered?",
+   "a": 1938,
    "type": "year",
    "unit": "year",
-   "fact": "Benjamin Franklin was in the crowd watching the 25-minute flight, 120 years before the Wright brothers."
+   "fact": "The newcomer, Sorex miipuvuchi, is the smallest shrew in North America, and its name comes from the Ute word for tiny.",
+   "src": "https://www.cnn.com/2026/12/17/science/shrew-new-land-mammal"
   },
   {
    "id": "anvae0fcr",
