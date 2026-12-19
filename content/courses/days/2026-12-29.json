@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-29",
+ "theme": "Down on the Farm",
+ "holes": [
+  {
+   "id": "adbx0m601",
+   "par": 4,
+   "cat": "history",
+   "q": "John Deere made his first steel plow from a broken saw blade in the 1830s. By 1849, how many plows a year was his business turning out?",
+   "a": 2000,
+   "type": "number",
+   "unit": "plows",
+   "fact": "Prairie soil stuck to the old cast-iron plows, but it slid right off Deere's polished steel.",
+   "src": "https://www.deere.com/international/en/our-company/history/"
+  },
+  {
+   "id": "a0dkhzlj5",
+   "par": 5,
+   "cat": "geo",
+   "q": "About how many kernels are on an average ear of corn?",
+   "a": 800,
+   "type": "number",
+   "unit": "kernels",
+   "fact": "They usually grow in 16 rows, and the row count is almost always an even number.",
+   "src": "https://cropwatch.unl.edu/cropwatch-youth/facts"
+  },
+  {
+   "id": "auh5frlc4",
+   "par": 3,
+   "cat": "geo",
+   "q": "How many days does it take a chicken egg to hatch?",
+   "a": 21,
+   "type": "number",
+   "unit": "days",
+   "fact": "The chick breaks out with an \"egg tooth\" on its beak, which falls off soon after it hatches.",
+   "src": "https://extension.msstate.edu/agriculture/livestock/poultry/stages-chick-embryo-development"
+  }
+ ]
+}

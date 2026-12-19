@@ -324,6 +324,17 @@
    "type": "year",
    "unit": "year",
    "fact": "Benjamin Franklin was in the crowd watching the 25-minute flight, 120 years before the Wright brothers."
+  },
+  {
+   "id": "ave3j1sfe",
+   "par": 4,
+   "cat": "sports",
+   "q": "What's the fastest anyone has ever gone on skis, in miles per hour, to the nearest mile per hour?",
+   "a": 159,
+   "type": "number",
+   "unit": "mph",
+   "fact": "France's Simon Billy set the record in 2023, faster than a skydiver falling belly-down at about 120 mph.",
+   "src": "https://www.guinnessworldrecords.com/world-records/63523-fastest-skiing-speed-male"
   }
  ]
 }

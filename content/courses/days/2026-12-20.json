@@ -3,15 +3,15 @@
  "theme": "The Speed Major",
  "holes": [
   {
-   "id": "ave3j1sfe",
+   "id": "aop6n5649",
    "par": 4,
-   "cat": "sports",
-   "q": "What's the fastest anyone has ever gone on skis, in miles per hour, to the nearest mile per hour?",
-   "a": 159,
+   "cat": "news",
+   "q": "NASA's X-59, a jet built to swap the sonic boom for a quiet thump, just flew its 50th test flight. How fast was its top speed so far, to the nearest 10 mph?",
+   "a": 1010,
    "type": "number",
    "unit": "mph",
-   "fact": "France's Simon Billy set the record in 2023, faster than a skydiver falling belly-down at about 120 mph.",
-   "src": "https://www.guinnessworldrecords.com/world-records/63523-fastest-skiing-speed-male"
+   "fact": "The X-59 is 100 feet long, and its nose alone is longer than a school bus.",
+   "src": "https://www.accuweather.com/en/space-news/nasas-x-59-supersonic-jet-completes-its-50th-flight/1975888"
   },
   {
    "id": "abkqxmi3l",
