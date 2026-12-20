@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-30",
+ "theme": "By the Sea",
+ "holes": [
+  {
+   "id": "a3jlf0ph2",
+   "par": 4,
+   "cat": "history",
+   "q": "Boston Light, America's first lighthouse, was built on an island in Boston Harbor in what year?",
+   "a": 1716,
+   "type": "year",
+   "unit": "year",
+   "fact": "It was also the last U.S. lighthouse to lose its keepers, automated only in 1998.",
+   "src": "https://www.nps.gov/boha/learn/historyculture/boston-light.htm"
+  },
+  {
+   "id": "aoczs7brt",
+   "par": 5,
+   "cat": "geo",
+   "q": "In 1999, crews moved North Carolina's Cape Hatteras Lighthouse, all 4,830 tons of it, away from the eroding shore. How many feet did it travel?",
+   "a": 2900,
+   "type": "number",
+   "unit": "feet",
+   "fact": "The whole trip on steel rails took just over three weeks, and the light was shining again that November.",
+   "src": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+  },
+  {
+   "id": "aekueapfx",
+   "par": 3,
+   "cat": "pop",
+   "q": "In what year did Baywatch premiere on NBC?",
+   "a": 1989,
+   "type": "year",
+   "unit": "year",
+   "fact": "NBC canceled it after one season, yet by 1996 it drew an estimated 1.1 billion viewers a week, a Guinness record.",
+   "src": "https://www.guinnessworldrecords.com/world-records/66933-largest-tv-audience-series"
+  }
+ ]
+}

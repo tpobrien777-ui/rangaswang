@@ -3,15 +3,15 @@
  "theme": "Winter Wonderland",
  "holes": [
   {
-   "id": "abdtcx34c",
+   "id": "aj5uybknp",
    "par": 4,
-   "cat": "history",
-   "q": "Frank Zamboni's first ice resurfacer smoothed the rink at his skating rink in Paramount, California. In what year did it start working?",
-   "a": 1949,
-   "type": "year",
-   "unit": "year",
-   "fact": "Before it, three or four workers needed more than an hour to resurface the ice by hand.",
-   "src": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/"
+   "cat": "news",
+   "q": "Dune: Part Three opened in theaters on Friday. Counting early screenings, how many million dollars did it take in on its first day in the U.S. and Canada?",
+   "a": 40,
+   "type": "number",
+   "unit": "million $",
+   "fact": "Avengers: Doomsday opened the same day and took $180 million, the biggest single day in box office history.",
+   "src": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
   },
   {
    "id": "ag62gpjey",
