@@ -3,14 +3,15 @@
  "theme": "Body Basics",
  "holes": [
   {
-   "id": "an0ywdb9j",
+   "id": "am2bctlaq",
    "par": 4,
-   "cat": "history",
-   "q": "In what year did surgeons perform the first human heart transplant?",
-   "a": 1967,
-   "type": "year",
-   "unit": "year",
-   "fact": "Christiaan Barnard did it in Cape Town, South Africa, and his patient lived 18 more days."
+   "cat": "news",
+   "q": "AAA's holiday travel window opens Wednesday and runs through Jan. 3. To the nearest million, how many Americans will travel 50+ miles from home?",
+   "a": 121,
+   "type": "number",
+   "unit": "million people",
+   "fact": "That's 121.46 million, just 60,000 shy of last year's record, and about 108 million of them will go by car.",
+   "src": "https://gcn.com/aaa-projects-121-million-americans-travel/23992/"
   },
   {
    "id": "ajwo4perm",

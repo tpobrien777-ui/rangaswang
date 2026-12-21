@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-31",
+ "theme": "Countdown to Midnight",
+ "holes": [
+  {
+   "id": "aprvwrx8p",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did New Year's Rockin' Eve, the TV countdown Dick Clark made famous, first air?",
+   "a": 1972,
+   "type": "year",
+   "unit": "year",
+   "fact": "Dick Clark wasn't the first host. The rock band Three Dog Night hosted the original, on NBC.",
+   "src": "https://en.wikipedia.org/wiki/Dick_Clark%27s_New_Year%27s_Rockin%27_Eve"
+  },
+  {
+   "id": "ace36js8v",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year was the Coney Island Polar Bear Club, famous for its icy New Year's Day plunge, founded?",
+   "a": 1903,
+   "type": "year",
+   "unit": "year",
+   "fact": "It's the oldest winter swimming club in the U.S., started by fitness showman Bernarr Macfadden.",
+   "src": "https://www.atlasobscura.com/articles/the-new-years-ritual-of-plunging-into-frigid-waters-started-with-a-strongman-at-coney-island"
+  },
+  {
+   "id": "auy2bayrn",
+   "par": 3,
+   "cat": "geo",
+   "q": "To the nearest ounce, how many fluid ounces of bubbly are in a standard bottle of champagne?",
+   "a": 25,
+   "type": "number",
+   "unit": "fluid ounces",
+   "fact": "A giant Nebuchadnezzar bottle holds as much as 20 standard bottles.",
+   "src": "https://en.wikipedia.org/wiki/Wine_bottle"
+  }
+ ]
+}

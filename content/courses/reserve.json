@@ -346,6 +346,16 @@
    "unit": "year",
    "fact": "Before it, three or four workers needed more than an hour to resurface the ice by hand.",
    "src": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/"
+  },
+  {
+   "id": "an0ywdb9j",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did surgeons perform the first human heart transplant?",
+   "a": 1967,
+   "type": "year",
+   "unit": "year",
+   "fact": "Christiaan Barnard did it in Cape Town, South Africa, and his patient lived 18 more days."
   }
  ]
 }
