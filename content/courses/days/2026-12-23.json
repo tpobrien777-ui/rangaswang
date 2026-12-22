@@ -3,15 +3,15 @@
  "theme": "Cold Hard Cash",
  "holes": [
   {
-   "id": "af0z4q5od",
+   "id": "axiei49qv",
    "par": 4,
-   "cat": "history",
-   "q": "Diners Club handed out the first general-purpose credit card after its founder forgot his wallet at a New York restaurant. In what year?",
-   "a": 1950,
-   "type": "year",
-   "unit": "year",
-   "fact": "At first the card worked only for paying restaurant bills.",
-   "src": "https://www.dinersclub.com/about-us/history"
+   "cat": "news",
+   "q": "F1 just reported record crowds for 2026, led by the British Grand Prix. To the nearest thousand, how many fans attended that race weekend?",
+   "a": 564000,
+   "type": "number",
+   "unit": "fans",
+   "fact": "Every race on the 2026 calendar sold out, and 14 of them set new attendance records.",
+   "src": "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/"
   },
   {
    "id": "alyk1m9xg",

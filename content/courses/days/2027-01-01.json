@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-01",
+ "theme": "Fresh Start",
+ "holes": [
+  {
+   "id": "acluaklg6",
+   "par": 4,
+   "cat": "history",
+   "q": "England and its American colonies once started the new year on March 25. In what year did Jan. 1 officially become New Year's Day there?",
+   "a": 1752,
+   "type": "year",
+   "unit": "year",
+   "fact": "The same year, the calendar jumped from Sept. 2 straight to Sept. 14 to catch up with the rest of Europe.",
+   "src": "https://www.historytoday.com/archive/gregorian-calendar-adopted-england"
+  },
+  {
+   "id": "a2e2asri7",
+   "par": 5,
+   "cat": "geo",
+   "q": "Between one New Year's Day and the next, how many miles does Earth travel on its trip around the Sun, in millions of miles?",
+   "a": 584,
+   "type": "number",
+   "unit": "million miles",
+   "fact": "That works out to about 66,600 miles an hour, and you never feel a thing.",
+   "src": "https://space.com/33527-how-fast-is-earth-moving.html"
+  },
+  {
+   "id": "ansism3go",
+   "par": 3,
+   "cat": "geo",
+   "q": "From the first place on Earth to hit midnight on New Year's Eve to the last, how many hours does it take the whole world to reach the new year?",
+   "a": 26,
+   "type": "number",
+   "unit": "hours",
+   "fact": "Time zones run from 14 hours ahead of London in Kiribati to 12 hours behind on uninhabited Baker Island.",
+   "src": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+  }
+ ]
+}

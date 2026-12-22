@@ -356,6 +356,17 @@
    "type": "year",
    "unit": "year",
    "fact": "Christiaan Barnard did it in Cape Town, South Africa, and his patient lived 18 more days."
+  },
+  {
+   "id": "af0z4q5od",
+   "par": 4,
+   "cat": "history",
+   "q": "Diners Club handed out the first general-purpose credit card after its founder forgot his wallet at a New York restaurant. In what year?",
+   "a": 1950,
+   "type": "year",
+   "unit": "year",
+   "fact": "At first the card worked only for paying restaurant bills.",
+   "src": "https://www.dinersclub.com/about-us/history"
   }
  ]
 }
