@@ -367,6 +367,17 @@
    "unit": "year",
    "fact": "At first the card worked only for paying restaurant bills.",
    "src": "https://www.dinersclub.com/about-us/history"
+  },
+  {
+   "id": "atj1snmdp",
+   "par": 4,
+   "cat": "history",
+   "q": "NORAD's Santa tracker began after a newspaper ad printed the wrong phone number and kids reached a military command center instead. In what year?",
+   "a": 1955,
+   "type": "year",
+   "unit": "year",
+   "fact": "Col. Harry Shoup picked up, played along as Santa, and told his staff to give kids Santa's location whenever they called.",
+   "src": "https://airandspace.si.edu/stories/editorial/yes-norad-says-there-santa-claus"
   }
  ]
 }

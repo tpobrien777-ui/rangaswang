@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "theme": "Going Underground",
+ "holes": [
+  {
+   "id": "aikon6aw3",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the world's first underground railway open, beneath the streets of London?",
+   "a": 1863,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its first trains were pulled by steam locomotives, and about 38,000 people rode it on opening day.",
+   "src": "https://en.wikipedia.org/wiki/Metropolitan_Railway"
+  },
+  {
+   "id": "ag83zwy0l",
+   "par": 5,
+   "cat": "geo",
+   "q": "The Kola Superdeep Borehole in Russia is the deepest hole humans have ever drilled. How deep does it go, in feet?",
+   "a": 40230,
+   "type": "number",
+   "unit": "feet",
+   "fact": "After nearly 20 years of drilling, it's still only about a third of the way through the crust, and the rock at the bottom was around 356°F.",
+   "src": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+  },
+  {
+   "id": "acta40acz",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did Boston open America's first subway, under Tremont Street?",
+   "a": 1897,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its tunnel is still in daily use by the Green Line, making it the oldest subway tunnel in North America.",
+   "src": "https://en.wikipedia.org/wiki/Tremont_Street_subway"
+  }
+ ]
+}
