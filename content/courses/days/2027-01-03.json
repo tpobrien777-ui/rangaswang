@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-03",
+ "theme": "The Volcano Major",
+ "holes": [
+  {
+   "id": "aw2dzzhf1",
+   "par": 4,
+   "cat": "geo",
+   "q": "How hot is the lava when it erupts from Hawaii's Kīlauea volcano, in °F, to the nearest 10 degrees?",
+   "a": 2140,
+   "type": "number",
+   "unit": "°F",
+   "fact": "That's hot enough to melt copper and nearly four times hotter than a home oven's top setting.",
+   "src": "https://www.usgs.gov/faqs/how-hot-a-hawaiian-volcano"
+  },
+  {
+   "id": "a6b4sedih",
+   "par": 5,
+   "cat": "history",
+   "q": "When Krakatoa erupted in 1883, people heard the blast on an island across the Indian Ocean. How many miles away was it, to the nearest 100 miles?",
+   "a": 2900,
+   "type": "number",
+   "unit": "miles",
+   "fact": "Listeners on Rodrigues Island thought it was distant cannon fire. It's the farthest an eruption has ever been heard.",
+   "src": "https://www.guinnessworldrecords.com/world-records/74129-farthest-distance-from-which-a-volcanic-eruption-has-been-heard"
+  },
+  {
+   "id": "aome34qz0",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did ash from Iceland's Eyjafjallajökull volcano shut down air travel across Europe?",
+   "a": 2010,
+   "type": "year",
+   "unit": "year",
+   "fact": "About 100,000 flights were canceled and some 7 million people were stranded in one week.",
+   "src": "https://www.guinnessworldrecords.com/world-records/biggest-climatic-disruption-to-air-travel-"
+  }
+ ]
+}

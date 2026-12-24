@@ -378,6 +378,17 @@
    "unit": "year",
    "fact": "Col. Harry Shoup picked up, played along as Santa, and told his staff to give kids Santa's location whenever they called.",
    "src": "https://airandspace.si.edu/stories/editorial/yes-norad-says-there-santa-claus"
+  },
+  {
+   "id": "ai46phfh6",
+   "par": 4,
+   "cat": "sports",
+   "q": "In what year did the NBA play its first game on Christmas Day?",
+   "a": 1947,
+   "type": "year",
+   "unit": "year",
+   "fact": "That was the league's second season, and it has played on Christmas nearly every year since.",
+   "src": "https://en.wikipedia.org/wiki/NBA_Christmas_games"
   }
  ]
 }

@@ -3,15 +3,15 @@
  "theme": "Christmas Morning",
  "holes": [
   {
-   "id": "ai46phfh6",
+   "id": "aj0kjo1z5",
    "par": 4,
-   "cat": "sports",
-   "q": "In what year did the NBA play its first game on Christmas Day?",
-   "a": 1947,
+   "cat": "news",
+   "q": "The Dow climbed back above 50,000 on Wednesday, Dec. 23. In what year did it first close above 10,000?",
+   "a": 1999,
    "type": "year",
    "unit": "year",
-   "fact": "That was the league's second season, and it has played on Christmas nearly every year since.",
-   "src": "https://en.wikipedia.org/wiki/NBA_Christmas_games"
+   "fact": "It got there on March 29, 1999. Wednesday's close of 50,106.46 is five times that.",
+   "src": "https://money.cnn.com/1999/03/29/markets/marketwrap/"
   },
   {
    "id": "ak7az5fje",
