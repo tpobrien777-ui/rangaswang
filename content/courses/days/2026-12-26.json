@@ -3,15 +3,15 @@
  "theme": "Unwrapped",
  "holes": [
   {
-   "id": "a9k6zbevp",
+   "id": "anmlx6fq2",
    "par": 4,
-   "cat": "history",
-   "q": "In what year was Bubble Wrap invented?",
-   "a": 1957,
-   "type": "year",
-   "unit": "year",
-   "fact": "Its inventors were trying to make textured wallpaper. It caught on as packaging only when IBM used it to ship computers.",
-   "src": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+   "cat": "news",
+   "q": "On Wednesday, James Harden passed Hall of Famer Isiah Thomas for 10th place on the NBA's career assists list. How many career assists did Thomas finish with?",
+   "a": 9061,
+   "type": "number",
+   "unit": "assists",
+   "fact": "Thomas spent all 13 of his NBA seasons with the Detroit Pistons, and Russell Westbrook needed assist No. 9,062 to pass him in 2023.",
+   "src": "https://www.nba.com/news/russell-westbrook-passes-isiah-thomas-for-9th-in-career-assists"
   },
   {
    "id": "a2ahyagyc",

@@ -389,6 +389,17 @@
    "unit": "year",
    "fact": "That was the league's second season, and it has played on Christmas nearly every year since.",
    "src": "https://en.wikipedia.org/wiki/NBA_Christmas_games"
+  },
+  {
+   "id": "a9k6zbevp",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year was Bubble Wrap invented?",
+   "a": 1957,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its inventors were trying to make textured wallpaper. It caught on as packaging only when IBM used it to ship computers.",
+   "src": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
   }
  ]
 }

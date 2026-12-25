@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-04",
+ "theme": "Toy Box",
+ "holes": [
+  {
+   "id": "amwi23i5k",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did Play-Doh first go on sale as a children's toy?",
+   "a": 1956,
+   "type": "year",
+   "unit": "year",
+   "fact": "It started out as a putty for wiping coal soot off wallpaper.",
+   "src": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
+  },
+  {
+   "id": "a761fd5jr",
+   "par": 5,
+   "cat": "sports",
+   "q": "The world record for the longest flying disc throw was set in Nevada in 2016. To the nearest foot, how far did it fly?",
+   "a": 1109,
+   "type": "number",
+   "unit": "feet",
+   "fact": "That's more than three football fields, helped by a 38 mph tailwind.",
+   "src": "https://www.guinnessworldrecords.com/world-records/66339-flying-disc-distance-men"
+  },
+  {
+   "id": "ah7gb7mza",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did the Etch A Sketch first go on sale in the U.S.?",
+   "a": 1960,
+   "type": "year",
+   "unit": "year",
+   "fact": "There's no ink inside: the knobs drag a stylus that scrapes aluminum powder off the back of the screen.",
+   "src": "https://www.history.com/articles/etch-a-sketch-toy-history"
+  }
+ ]
+}
