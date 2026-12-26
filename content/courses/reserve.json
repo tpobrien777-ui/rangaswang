@@ -400,6 +400,17 @@
    "unit": "year",
    "fact": "Its inventors were trying to make textured wallpaper. It caught on as packaging only when IBM used it to ship computers.",
    "src": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+  },
+  {
+   "id": "a5ehyvc2s",
+   "par": 4,
+   "cat": "geo",
+   "q": "In 2025, an Indiana gardener grew the tallest sunflower on record. To the nearest foot, how tall was it?",
+   "a": 36,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Grown from German seed in Fort Wayne, it smashed a 30-foot record that had stood for more than a decade.",
+   "src": "https://www.guinnessworldrecords.com/world-records/tallest-sunflower"
   }
  ]
 }

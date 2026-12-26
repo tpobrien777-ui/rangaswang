@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-05",
+ "theme": "Pizza Party",
+ "holes": [
+  {
+   "id": "aadfmxwhk",
+   "par": 4,
+   "cat": "history",
+   "q": "Lombardi's in New York City is often called America's first pizzeria. In what year does it say it got its license?",
+   "a": 1905,
+   "type": "year",
+   "unit": "year",
+   "fact": "Historians have since found ads for a rival pizza maker, Filippo Milone, from as early as 1903.",
+   "src": "https://www.history.com/articles/pizza-origins-discovery-new-york-filippo-milone-lombardis"
+  },
+  {
+   "id": "az4w64e72",
+   "par": 5,
+   "cat": "pop",
+   "q": "The world's largest pizza was baked at the Los Angeles Convention Center in 2023. To the nearest 10 square feet, how big was it?",
+   "a": 13990,
+   "type": "number",
+   "unit": "square feet",
+   "fact": "It took 13,653 pounds of dough and about 630,000 slices of pepperoni.",
+   "src": "https://www.guinnessworldrecords.com/news/2023/1/youtuber-airrack-claims-slice-of-history-with-worlds-largest-pizza-735637"
+  },
+  {
+   "id": "atvhoi67s",
+   "par": 3,
+   "cat": "history",
+   "q": "Domino's began as a single shop called DomiNick's in Ypsilanti, Michigan. In what year did the Monaghan brothers buy it?",
+   "a": 1960,
+   "type": "year",
+   "unit": "year",
+   "fact": "A year later, James Monaghan traded his half of the business to his brother Tom for a Volkswagen Beetle.",
+   "src": "https://media.dominos.com/stories/60th-birthday/"
+  }
+ ]
+}

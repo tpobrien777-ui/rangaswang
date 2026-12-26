@@ -3,15 +3,15 @@
  "theme": "The Giant Major",
  "holes": [
   {
-   "id": "a5ehyvc2s",
+   "id": "ar4mvz636",
    "par": 4,
-   "cat": "geo",
-   "q": "In 2025, an Indiana gardener grew the tallest sunflower on record. To the nearest foot, how tall was it?",
-   "a": 36,
-   "type": "number",
-   "unit": "feet",
-   "fact": "Grown from German seed in Fort Wayne, it smashed a 30-foot record that had stood for more than a decade.",
-   "src": "https://www.guinnessworldrecords.com/world-records/tallest-sunflower"
+   "cat": "news",
+   "q": "Hollywood's U.S. and Canada box office passed $10 billion for 2026 on Dec. 22, a first since the pandemic. In what year did it first top $10 billion?",
+   "a": 2009,
+   "type": "year",
+   "unit": "year",
+   "fact": "It crossed the mark in mid-December 2009, and the all-time record is $11.9 billion, set in 2018.",
+   "src": "https://collider.com/hollywood-tops-10-billion-for-first-time-in-2009/"
   },
   {
    "id": "a0tc0yl66",
