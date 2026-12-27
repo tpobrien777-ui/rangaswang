@@ -3,15 +3,15 @@
  "theme": "Lunch Box",
  "holes": [
   {
-   "id": "a70i4nwik",
+   "id": "av937wore",
    "par": 4,
-   "cat": "pop",
-   "q": "Oscar Mayer's Lunchables, the little trays of crackers, cheese and meat, went on sale nationwide in what year?",
-   "a": 1988,
-   "type": "year",
-   "unit": "year",
-   "fact": "They were dreamed up as a way to sell more bologna.",
-   "src": "https://en.wikipedia.org/wiki/Lunchables"
+   "cat": "news",
+   "q": "Jumanji: Open World set a record for a movie opening on Christmas Day. To the nearest million, how many dollars did it make that day in the U.S. and Canada?",
+   "a": 26,
+   "type": "number",
+   "unit": "million dollars",
+   "fact": "It edged out the old record holder, 2009's Sherlock Holmes, which made $24.6 million on Christmas Day.",
+   "src": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/avengers-doomsday-leads-one-of-best-christmas-days-at-box-office-ever/"
   },
   {
    "id": "ahsg6jup9",

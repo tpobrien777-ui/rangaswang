@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-06",
+ "theme": "Storm Chasers",
+ "holes": [
+  {
+   "id": "a7su7vnp8",
+   "par": 4,
+   "cat": "geo",
+   "q": "The heaviest hailstone ever found in the U.S. fell on Vivian, South Dakota, in 2010. How many ounces did it weigh?",
+   "a": 31,
+   "type": "number",
+   "unit": "ounces",
+   "fact": "It measured 8 inches across, about the size of a volleyball.",
+   "src": "https://www.weather.gov/abr/vivianhailstone"
+  },
+  {
+   "id": "aofki94xi",
+   "par": 5,
+   "cat": "geo",
+   "q": "About how many tornadoes touch down in the United States in an average year?",
+   "a": 1200,
+   "type": "number",
+   "unit": "tornadoes",
+   "fact": "Official U.S. tornado records only go back to 1950, so the true long-term average is unknown.",
+   "src": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/"
+  },
+  {
+   "id": "ajpkdzf3h",
+   "par": 3,
+   "cat": "history",
+   "q": "In what year did the United States start giving hurricanes women's names?",
+   "a": 1953,
+   "type": "year",
+   "unit": "year",
+   "fact": "Men's names didn't join the Atlantic storm lists until 1979.",
+   "src": "https://www.nhc.noaa.gov/aboutnames_history.shtml"
+  }
+ ]
+}

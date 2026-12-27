@@ -411,6 +411,17 @@
    "unit": "feet",
    "fact": "Grown from German seed in Fort Wayne, it smashed a 30-foot record that had stood for more than a decade.",
    "src": "https://www.guinnessworldrecords.com/world-records/tallest-sunflower"
+  },
+  {
+   "id": "a70i4nwik",
+   "par": 4,
+   "cat": "pop",
+   "q": "Oscar Mayer's Lunchables, the little trays of crackers, cheese and meat, went on sale nationwide in what year?",
+   "a": 1988,
+   "type": "year",
+   "unit": "year",
+   "fact": "They were dreamed up as a way to sell more bologna.",
+   "src": "https://en.wikipedia.org/wiki/Lunchables"
   }
  ]
 }
