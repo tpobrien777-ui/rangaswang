@@ -422,6 +422,17 @@
    "unit": "year",
    "fact": "They were dreamed up as a way to sell more bologna.",
    "src": "https://en.wikipedia.org/wiki/Lunchables"
+  },
+  {
+   "id": "adbx0m601",
+   "par": 4,
+   "cat": "history",
+   "q": "John Deere made his first steel plow from a broken saw blade in the 1830s. By 1849, how many plows a year was his business turning out?",
+   "a": 2000,
+   "type": "number",
+   "unit": "plows",
+   "fact": "Prairie soil stuck to the old cast-iron plows, but it slid right off Deere's polished steel.",
+   "src": "https://www.deere.com/international/en/our-company/history/"
   }
  ]
 }

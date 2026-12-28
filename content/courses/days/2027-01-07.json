@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-07",
+ "theme": "Bird Brains",
+ "holes": [
+  {
+   "id": "a5ep5bsl8",
+   "par": 4,
+   "cat": "geo",
+   "q": "An active hummingbird's heart races to keep up with its wings. About how many times a minute does it beat?",
+   "a": 1200,
+   "type": "number",
+   "unit": "beats per minute",
+   "fact": "A flying pigeon's heart beats about 600 times a minute, only half as fast.",
+   "src": "https://www.audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours"
+  },
+  {
+   "id": "a5e84q3o7",
+   "par": 5,
+   "cat": "geo",
+   "q": "Emperor penguins dive deeper than any other bird. To the nearest 10 feet, how deep is the deepest dive ever measured?",
+   "a": 1850,
+   "type": "number",
+   "unit": "feet",
+   "fact": "That's deeper than the Empire State Building is tall, all on one breath.",
+   "src": "https://guinnessworldrecords.com/world-records/deepest-dive-by-a-bird"
+  },
+  {
+   "id": "al64bfagf",
+   "par": 3,
+   "cat": "history",
+   "q": "The bald eagle had come back so strongly that it was taken off the endangered species list. In what year?",
+   "a": 2007,
+   "type": "year",
+   "unit": "year",
+   "fact": "The lower 48 states had just 417 nesting pairs in 1963, and 9,789 by then.",
+   "src": "https://www.fws.gov/story/2007-06/bald-eagle-soars-endangered-species-list-secretary-kempthorne-eagle-has-returned"
+  }
+ ]
+}

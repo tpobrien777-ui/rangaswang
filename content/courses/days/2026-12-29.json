@@ -3,15 +3,15 @@
  "theme": "Down on the Farm",
  "holes": [
   {
-   "id": "adbx0m601",
+   "id": "a82msipxt",
    "par": 4,
-   "cat": "history",
-   "q": "John Deere made his first steel plow from a broken saw blade in the 1830s. By 1849, how many plows a year was his business turning out?",
-   "a": 2000,
+   "cat": "news",
+   "q": "On Dec. 26, a SpaceX Falcon 9 lifted off from California with a fresh batch of Starlink internet satellites. How many satellites did it carry?",
+   "a": 27,
    "type": "number",
-   "unit": "plows",
-   "fact": "Prairie soil stuck to the old cast-iron plows, but it slid right off Deere's polished steel.",
-   "src": "https://www.deere.com/international/en/our-company/history/"
+   "unit": "satellites",
+   "fact": "Its booster landed on a drone ship off Baja California, finishing its 10th flight.",
+   "src": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
   },
   {
    "id": "a0dkhzlj5",
