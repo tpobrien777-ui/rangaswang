@@ -433,6 +433,17 @@
    "unit": "plows",
    "fact": "Prairie soil stuck to the old cast-iron plows, but it slid right off Deere's polished steel.",
    "src": "https://www.deere.com/international/en/our-company/history/"
+  },
+  {
+   "id": "a3jlf0ph2",
+   "par": 4,
+   "cat": "history",
+   "q": "Boston Light, America's first lighthouse, was built on an island in Boston Harbor in what year?",
+   "a": 1716,
+   "type": "year",
+   "unit": "year",
+   "fact": "It was also the last U.S. lighthouse to lose its keepers, automated only in 1998.",
+   "src": "https://www.nps.gov/boha/learn/historyculture/boston-light.htm"
   }
  ]
 }

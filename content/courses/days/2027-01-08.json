@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-08",
+ "theme": "Deep Freeze",
+ "holes": [
+  {
+   "id": "ab8nazftt",
+   "par": 4,
+   "cat": "history",
+   "q": "Clarence Birdseye's quick-frozen foods first went on sale to shoppers in Springfield, Massachusetts, in what year?",
+   "a": 1930,
+   "type": "year",
+   "unit": "year",
+   "fact": "He got the idea while fur trapping in Labrador, watching Inuit fishermen freeze their catch in the bitter cold.",
+   "src": "https://www.massmoments.org/moment-details/clarence-birdseye-tests-frozen-food.html"
+  },
+  {
+   "id": "akiuwqvcn",
+   "par": 5,
+   "cat": "geo",
+   "q": "The most snow ever measured in a single day in the U.S. fell at Silver Lake, Colorado, in April 1921. To the nearest inch, how many inches fell in 24 hours?",
+   "a": 76,
+   "type": "number",
+   "unit": "inches",
+   "fact": "That's more than 6 feet of snow in one day, and the record has stood for over a century.",
+   "src": "https://www.ncei.noaa.gov/access/monitoring/ncec/records"
+  },
+  {
+   "id": "ak2h9ib6x",
+   "par": 3,
+   "cat": "geo",
+   "q": "Fresh water freezes at 32 °F. To the nearest degree, at what temperature in °F does ocean water freeze?",
+   "a": 28,
+   "type": "number",
+   "unit": "°F",
+   "fact": "The salt gets in the way of ice crystals forming, and the sea ice that does form pushes most of that salt back out.",
+   "src": "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+  }
+ ]
+}

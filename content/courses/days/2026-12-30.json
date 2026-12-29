@@ -3,15 +3,15 @@
  "theme": "By the Sea",
  "holes": [
   {
-   "id": "a3jlf0ph2",
+   "id": "a8ypuubi3",
    "par": 4,
-   "cat": "history",
-   "q": "Boston Light, America's first lighthouse, was built on an island in Boston Harbor in what year?",
-   "a": 1716,
-   "type": "year",
-   "unit": "year",
-   "fact": "It was also the last U.S. lighthouse to lose its keepers, automated only in 1998.",
-   "src": "https://www.nps.gov/boha/learn/historyculture/boston-light.htm"
+   "cat": "news",
+   "q": "Rocket Lab just wrapped up a record year with a Dec. 27 launch from New Zealand. Counting its suborbital HASTE flights, how many Electron missions did it fly in 2026?",
+   "a": 26,
+   "type": "number",
+   "unit": "missions",
+   "fact": "Every one of them succeeded, and it was the fifth year in a row Rocket Lab broke its own launch record.",
+   "src": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html"
   },
   {
    "id": "aoczs7brt",
