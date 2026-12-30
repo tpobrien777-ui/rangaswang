@@ -444,6 +444,17 @@
    "unit": "year",
    "fact": "It was also the last U.S. lighthouse to lose its keepers, automated only in 1998.",
    "src": "https://www.nps.gov/boha/learn/historyculture/boston-light.htm"
+  },
+  {
+   "id": "aprvwrx8p",
+   "par": 4,
+   "cat": "pop",
+   "q": "In what year did New Year's Rockin' Eve, the TV countdown Dick Clark made famous, first air?",
+   "a": 1972,
+   "type": "year",
+   "unit": "year",
+   "fact": "Dick Clark wasn't the first host. The rock band Three Dog Night hosted the original, on NBC.",
+   "src": "https://en.wikipedia.org/wiki/Dick_Clark%27s_New_Year%27s_Rockin%27_Eve"
   }
  ]
 }

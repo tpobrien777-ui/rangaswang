@@ -3,15 +3,15 @@
  "theme": "Countdown to Midnight",
  "holes": [
   {
-   "id": "aprvwrx8p",
+   "id": "apvtnkpsg",
    "par": 4,
-   "cat": "pop",
-   "q": "In what year did New Year's Rockin' Eve, the TV countdown Dick Clark made famous, first air?",
-   "a": 1972,
-   "type": "year",
-   "unit": "year",
-   "fact": "Dick Clark wasn't the first host. The rock band Three Dog Night hosted the original, on NBC.",
-   "src": "https://en.wikipedia.org/wiki/Dick_Clark%27s_New_Year%27s_Rockin%27_Eve"
+   "cat": "news",
+   "q": "Idaho's New Year's Eve Potato Drop moves to Caldwell this year, where a giant lit-up spud called the GlowTato will be lowered at midnight. How many pounds does it weigh?",
+   "a": 3200,
+   "type": "number",
+   "unit": "pounds",
+   "fact": "Other towns drop a 600-pound MoonPie in Mobile, Ala., and a 600-pound walleye in Port Clinton, Ohio.",
+   "src": "https://www.yahoo.com/news/article/forget-the-times-square-ball-americans-are-ringing-in-new-years-eve-with-a-3200-pound-potato-a-giant-high-heel-and-other-wonderfully-weird-things-212839874.html"
   },
   {
    "id": "ace36js8v",

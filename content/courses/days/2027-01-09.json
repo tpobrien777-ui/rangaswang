@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-09",
+ "theme": "Word Nerds",
+ "holes": [
+  {
+   "id": "au29iwsvx",
+   "par": 4,
+   "cat": "pop",
+   "q": "No counting allowed: how many letters are in pneumonoultramicroscopicsilicovolcanoconiosis, the longest word in major English dictionaries?",
+   "a": 45,
+   "type": "number",
+   "unit": "letters",
+   "fact": "It names a lung disease from breathing fine volcanic dust, and a puzzle club's president coined it in 1935 just to be the longest word.",
+   "src": "https://en.wikipedia.org/wiki/Pneumonoultramicroscopicsilicovolcanoconiosis"
+  },
+  {
+   "id": "ax7pxnrny",
+   "par": 5,
+   "cat": "history",
+   "q": "In what year did Noah Webster publish An American Dictionary of the English Language, the book that gave us \"color\" instead of \"colour\"?",
+   "a": 1828,
+   "type": "year",
+   "unit": "year",
+   "fact": "It held about 70,000 entries, and Webster spent more than 20 years writing it.",
+   "src": "https://www.history.com/this-day-in-history/april-14/websters-american-dictionary-of-the-english-language-is-printed"
+  },
+  {
+   "id": "a1zxq7fb2",
+   "par": 3,
+   "cat": "history",
+   "q": "How many words are in the Pledge of Allegiance as it's said today?",
+   "a": 31,
+   "type": "number",
+   "unit": "words",
+   "fact": "The words \"under God\" were added in 1954, the last change to its wording.",
+   "src": "https://en.wikipedia.org/wiki/Pledge_of_Allegiance"
+  }
+ ]
+}
