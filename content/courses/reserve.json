@@ -455,6 +455,17 @@
    "unit": "year",
    "fact": "Dick Clark wasn't the first host. The rock band Three Dog Night hosted the original, on NBC.",
    "src": "https://en.wikipedia.org/wiki/Dick_Clark%27s_New_Year%27s_Rockin%27_Eve"
+  },
+  {
+   "id": "acluaklg6",
+   "par": 4,
+   "cat": "history",
+   "q": "England and its American colonies once started the new year on March 25. In what year did Jan. 1 officially become New Year's Day there?",
+   "a": 1752,
+   "type": "year",
+   "unit": "year",
+   "fact": "The same year, the calendar jumped from Sept. 2 straight to Sept. 14 to catch up with the rest of Europe.",
+   "src": "https://www.historytoday.com/archive/gregorian-calendar-adopted-england"
   }
  ]
 }

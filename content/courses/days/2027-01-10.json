@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-10",
+ "theme": "The Gold Major",
+ "holes": [
+  {
+   "id": "ayp5290th",
+   "par": 4,
+   "cat": "geo",
+   "q": "To the nearest pound, how much does a standard 400-ounce gold bar, the kind stacked in bank vaults, weigh?",
+   "a": 27,
+   "type": "number",
+   "unit": "pounds",
+   "fact": "It's about the size of a hardback book, yet it weighs about as much as a 2-year-old.",
+   "src": "https://www.lbma.org.uk/publications/the-otc-guide/london-good-delivery-gold-and-silver"
+  },
+  {
+   "id": "a44e0so2a",
+   "par": 5,
+   "cat": "geo",
+   "q": "If all the gold ever mined in human history were melted into one solid cube, about how many feet long would each side be?",
+   "a": 74,
+   "type": "number",
+   "unit": "feet",
+   "fact": "Every ring, coin and bar ever made, about 222,600 metric tons of it, would fit in a cube about as tall as a seven-story building.",
+   "src": "https://www.gold.org/about-gold/gold-supply/gold-mining/how-much-gold"
+  },
+  {
+   "id": "a9e76nudq",
+   "par": 3,
+   "cat": "pop",
+   "q": "In the U.S., an album goes gold when it hits how many thousand units sold?",
+   "a": 500,
+   "type": "number",
+   "unit": "thousand units",
+   "fact": "Platinum doubles it to 1 million, and since 2016 about 1,500 song streams count as one album sale.",
+   "src": "https://www.riaa.com/gold-platinum/about-awards/"
+  }
+ ]
+}

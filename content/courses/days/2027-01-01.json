@@ -3,15 +3,15 @@
  "theme": "Fresh Start",
  "holes": [
   {
-   "id": "acluaklg6",
+   "id": "afk3e73i7",
    "par": 4,
-   "cat": "history",
-   "q": "England and its American colonies once started the new year on March 25. In what year did Jan. 1 officially become New Year's Day there?",
-   "a": 1752,
-   "type": "year",
-   "unit": "year",
-   "fact": "The same year, the calendar jumped from Sept. 2 straight to Sept. 14 to catch up with the rest of Europe.",
-   "src": "https://www.historytoday.com/archive/gregorian-calendar-adopted-england"
+   "cat": "news",
+   "q": "On Dec. 29, the Carolina Hurricanes beat Pittsburgh 7-4 for their 30th win of the NHL season. How many games had they played to get there?",
+   "a": 39,
+   "type": "number",
+   "unit": "games",
+   "fact": "Only seven teams in NHL history have reached 30 wins in fewer than 40 games; the 1929-30 Bruins did it in 35.",
+   "src": "https://www.nhl.com/news/carolina-hurricanes-pittsburgh-penguins-game-recap-december-29-2026"
   },
   {
    "id": "a2e2asri7",
