@@ -466,6 +466,17 @@
    "unit": "year",
    "fact": "The same year, the calendar jumped from Sept. 2 straight to Sept. 14 to catch up with the rest of Europe.",
    "src": "https://www.historytoday.com/archive/gregorian-calendar-adopted-england"
+  },
+  {
+   "id": "aikon6aw3",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did the world's first underground railway open, beneath the streets of London?",
+   "a": 1863,
+   "type": "year",
+   "unit": "year",
+   "fact": "Its first trains were pulled by steam locomotives, and about 38,000 people rode it on opening day.",
+   "src": "https://en.wikipedia.org/wiki/Metropolitan_Railway"
   }
  ]
 }

@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-11",
+ "theme": "Breakfast Club",
+ "holes": [
+  {
+   "id": "ad31xpfx6",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year did Cheerios first hit store shelves, under the name CheeriOats?",
+   "a": 1941,
+   "type": "year",
+   "unit": "year",
+   "fact": "Quaker Oats complained about the word \"oats,\" so General Mills shortened the name to Cheerios in 1945.",
+   "src": "https://en.wikipedia.org/wiki/Cheerios"
+  },
+  {
+   "id": "apz3a37to",
+   "par": 5,
+   "cat": "pop",
+   "q": "The world's largest pancake was cooked in Rochdale, England, in 1994. To the nearest foot, how wide was it?",
+   "a": 49,
+   "type": "number",
+   "unit": "feet",
+   "fact": "It was only about an inch thick but weighed around 6,600 pounds, and the record still stands more than 30 years later.",
+   "src": "https://www.guinnessworldrecords.com/world-records/68403-largest-pancake"
+  },
+  {
+   "id": "agk2dd4yw",
+   "par": 4,
+   "cat": "geo",
+   "q": "Maple sap is mostly water, so it gets boiled down for hours. About how many gallons of sap does it take to make one gallon of maple syrup?",
+   "a": 40,
+   "type": "number",
+   "unit": "gallons",
+   "fact": "Fresh sap is only about 2% sugar, so a single tapped tree may give enough for only a quart or two of syrup a season.",
+   "src": "https://extension.umn.edu/natural-resources/forestry-and-wildlife/forestry/gathering-wild-grown-plants-and-fungi/homemade-maple-syrup"
+  }
+ ]
+}

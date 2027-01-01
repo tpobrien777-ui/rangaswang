@@ -3,15 +3,15 @@
  "theme": "Going Underground",
  "holes": [
   {
-   "id": "aikon6aw3",
+   "id": "arqrteao6",
    "par": 4,
-   "cat": "history",
-   "q": "In what year did the world's first underground railway open, beneath the streets of London?",
-   "a": 1863,
-   "type": "year",
-   "unit": "year",
-   "fact": "Its first trains were pulled by steam locomotives, and about 38,000 people rode it on opening day.",
-   "src": "https://en.wikipedia.org/wiki/Metropolitan_Railway"
+   "cat": "news",
+   "q": "At 20, Cooper Flagg just became the youngest NBA player to average 30 points and 10 assists over a calendar month. To the nearest point, how many points per game did he average in December?",
+   "a": 34,
+   "type": "number",
+   "unit": "points per game",
+   "fact": "He also averaged 10.9 assists, and closed the month with a 39-point triple-double against Miami without a single turnover, an NBA first.",
+   "src": "https://clutchpoints.com/nba/dallas-mavericks/why-20-year-old-cooper-flagg-is-already-the-6th-best-player-nba-as-calendar-flips-to-2027"
   },
   {
    "id": "ag83zwy0l",
