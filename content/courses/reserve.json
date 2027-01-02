@@ -477,6 +477,17 @@
    "unit": "year",
    "fact": "Its first trains were pulled by steam locomotives, and about 38,000 people rode it on opening day.",
    "src": "https://en.wikipedia.org/wiki/Metropolitan_Railway"
+  },
+  {
+   "id": "aw2dzzhf1",
+   "par": 4,
+   "cat": "geo",
+   "q": "How hot is the lava when it erupts from Hawaii's Kīlauea volcano, in °F, to the nearest 10 degrees?",
+   "a": 2140,
+   "type": "number",
+   "unit": "°F",
+   "fact": "That's hot enough to melt copper and nearly four times hotter than a home oven's top setting.",
+   "src": "https://www.usgs.gov/faqs/how-hot-a-hawaiian-volcano"
   }
  ]
 }

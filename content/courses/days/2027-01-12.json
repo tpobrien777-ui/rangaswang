@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-12",
+ "theme": "Top Dogs",
+ "holes": [
+  {
+   "id": "ayz20n3qi",
+   "par": 4,
+   "cat": "history",
+   "q": "In what year was the American Kennel Club founded?",
+   "a": 1884,
+   "type": "year",
+   "unit": "year",
+   "fact": "The first dog in its stud book was an English Setter named Adonis.",
+   "src": "https://www.akc.org/about/history/"
+  },
+  {
+   "id": "auxe8vp8o",
+   "par": 5,
+   "cat": "geo",
+   "q": "Zorba, an Old English Mastiff, is the longest dog on record. How many inches long was he, from nose to tail tip?",
+   "a": 99,
+   "type": "number",
+   "unit": "inches",
+   "fact": "That's 8 feet 3 inches, and in 1989 he weighed about 330 pounds, more than most NFL linemen.",
+   "src": "https://en.wikipedia.org/wiki/Zorba_(dog)"
+  },
+  {
+   "id": "adoab2x3p",
+   "par": 3,
+   "cat": "geo",
+   "q": "Puppies have 28 baby teeth. How many teeth does a full-grown dog have?",
+   "a": 42,
+   "type": "number",
+   "unit": "teeth",
+   "fact": "That's 10 more than an adult human's 32, and most puppies finish swapping them out by about 6 months old.",
+   "src": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/"
+  }
+ ]
+}

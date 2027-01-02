@@ -3,15 +3,15 @@
  "theme": "The Volcano Major",
  "holes": [
   {
-   "id": "aw2dzzhf1",
+   "id": "a1l7uzoff",
    "par": 4,
-   "cat": "geo",
-   "q": "How hot is the lava when it erupts from Hawaii's Kīlauea volcano, in °F, to the nearest 10 degrees?",
-   "a": 2140,
-   "type": "number",
-   "unit": "°F",
-   "fact": "That's hot enough to melt copper and nearly four times hotter than a home oven's top setting.",
-   "src": "https://www.usgs.gov/faqs/how-hot-a-hawaiian-volcano"
+   "cat": "news",
+   "q": "A storm just postponed Pasadena's Rose Parade for the first time ever, moving it off New Year's Day to Saturday. In what year was the first Rose Parade held?",
+   "a": 1890,
+   "type": "year",
+   "unit": "year",
+   "fact": "Pasadena's Valley Hunt Club started it with flower-covered horse carriages to show off California's mild winters.",
+   "src": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game"
   },
   {
    "id": "a6b4sedih",
